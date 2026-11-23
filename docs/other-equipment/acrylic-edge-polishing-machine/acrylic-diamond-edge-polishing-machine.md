@@ -46,7 +46,6 @@ The TD1000 Acrylic Diamond Edge Polishing Machine is a high-precision, high-effi
 
 ### **Sales Suggestions:**
 * **Pain Point Marketing**: For workshops suffering from slow manual flame polishing, crazing/cracking issues, or inconsistent edge clarity, emphasize the TD1000's **one-pass mirror finish** and **zero thermal stress** (no flame crazing).
-* **ROI Pitch**: Highlight how a single operator can replace 3–4 manual polishers while eliminating consumable sandpaper and polishing compound costs, enabling rapid payback.
 
 ### **Frequently Asked Questions (FAQ):**
 * **Q: Does the polished edge require secondary flame polishing or buffing?**

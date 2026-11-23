@@ -81,7 +81,6 @@ The specifications below are based on the standard parameter configurations for 
 | **Machine Size (Size)**       | 90 * 36 * 13 cm (35 * 14 * 5") | 69 * 57 * 13 cm (27 * 22 * 5") | 90 * 57 * 13 cm (35 * 22 * 5")              |
 | **Fire Way (Fire way)**       | **Direct fire type**           | **Direct fire type**           | **Direct fire type**                        |
 
-*(Price Reference: Starting from approx. $220.00 for the base model, varying by specific model configuration)*
 *(Global Shipping Options: **Ocean Freight DAP Door-to-Door / Specialized Truck Delivery**)*
 
 ---
@@ -132,15 +131,12 @@ Check out the appearance structure, stainless steel texture, multi-head independ
 
 ## 6. Commercial Terms & Purchasing Guide
 
-### 1. Restaurant Return on Investment (ROI)
-In high-turnover dining establishments specializing in clay pot rice or specialty cuisine, a reliable multi-head gas stove (**Commercial clay pot multiple gas stoves blazing multi-head gas stoves**) is essential for maximizing revenue. Its uniform heating capability ensures consistent food quality across multiple portions simultaneously, minimizing preparation bottlenecks, reducing fuel waste, and rapidly recovering equipment investment costs through increased table turnover.
-
-### 2. Logistics, Transportation & After-Sales Warranty
+### 1. Logistics, Transportation & After-Sales Warranty
 
 * **Precision Commercial Equipment Logistics & Delivery**:
   * **Ocean Freight DAP Door-to-Door / Specialized Truck Delivery**: Given the heavy-duty stainless steel build of commercial gas equipment, factory shipments utilize reinforced heavy-duty outer cartons, full honeycomb board padding, and shockproof pallets. We provide professional international logistics solutions including Delivery at Place (DAP) door-to-door and localized freight options to ensure safe delivery to your restaurant.
 * **Factory Warranty & Technical Support**: Core components are backed by an official factory warranty. CECLE provides a robust commercial spare parts supply chain and professional engineering support to assist with initial setup guidance and ongoing technical maintenance.
 
-### 3. Official Purchasing & Consultation
+### 2. Official Purchasing & Consultation
 
 * 🛒 **Official Direct Purchase Link**: [Click here to order Commercial clay pot multiple gas stoves blazing multi-head gas stoves from the official store](https://cecle.net/products/commercial-clay-pot-multiple-gas-stoves-blazing-multi-head-gas-stoves)

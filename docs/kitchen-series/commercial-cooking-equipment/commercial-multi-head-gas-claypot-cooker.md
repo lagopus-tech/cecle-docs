@@ -126,15 +126,12 @@ The following specifications are based on the standard parameter configuration o
 
 ## 6. Commercial Terms and Procurement Guide
 
-### 1. Restaurant Return on Investment (ROI)
-In high-traffic restaurants specializing in claypot rice or specialty cuisine, a reliable multi-burner gas cooktop (**Commercial multi-burner gas cooktop with oven claypot rice dumplings**) is the key to maximizing profits. Its characteristic of simultaneous high-efficiency heating across multiple burners ensures consistent quality for multiple outputs, thereby reducing serving bottlenecks, lowering gas consumption, and rapidly recovering equipment investment costs through increased table turnover rates.
-
-### 2. Logistics, Shipping, and After-Sales Warranty
+### 1. Logistics, Shipping, and After-Sales Warranty
 
 * **Precision Commercial Equipment Logistics Delivery**:
   * **Express DAP Door-to-Door**: Given the weight and structural characteristics of commercial stainless steel gas equipment, all units leave the factory packed with heavy-duty crush-resistant outer cartons, fully wrapped honeycomb cardboard, and shock-absorbent wooden pallets for deep reinforcement. We provide mature and standardized international logistics services to ensure the equipment is safely delivered to your restaurant without damage.
 * **Factory Warranty and Technical Support**: Core components come with an official original manufacturer warranty. CECLE possesses a sound commercial spare parts supply chain and a professional engineering team, providing you with full-process installation guidance and long-term maintenance technical support.
 
-### 3. Official Procurement and Consultation
+### 2. Official Procurement and Consultation
 
 * 🛒 **Official Direct Purchase Link**: [Click here to order Commercial multi-burner gas cooktop with oven claypot rice dumplings at the official store](https://cecle.net/es/products/commercial-multi-burner-gas-cooktop-with-oven-claypot-rice-dumplings)

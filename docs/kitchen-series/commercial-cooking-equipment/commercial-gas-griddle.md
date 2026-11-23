@@ -129,15 +129,12 @@ View the appearance structure, stainless steel texture, large-area griddle fryin
 
 ## VI. Commercial Terms & Purchasing Guide
 
-### 1. Store Return on Investment (ROI)
-In teppanyaki restaurants, burger shops, or fast-food snack stalls, a high-efficiency, high-firepower commercial gas teppanyaki (**Commercial gas griddle stainless steel iron plate frying**) is a core tool for generating high revenues. Its powerful output of up to 10.8kw and large, thickened iron plate ensure that ingredients are instantly heated to lock in moisture, significantly shortening cooking times and enhancing texture. Its outstanding production efficiency and durability typically allow investors to recoup equipment costs within a very short period through increased per-customer order profits.
-
-### 2. Logistics, Shipping, and After-Sales Warranty
+### 1. Logistics, Shipping, and After-Sales Warranty
 
 * **Precision Commercial Equipment Logistics Distribution**:
   * **Sea DDP Door-to-Door / Dedicated Truck Freight**: Given the weight and structural characteristics of commercial stainless steel gas equipment, factory shipments utilize heavy-duty crush-resistant outer cartons, fully enveloped honeycomb cardboard, and shock-absorbent wooden pallets for deep reinforcement. We provide well-established international logistics customs clearance and duties-paid delivery (DDP) alongside local freight services, ensuring heavy equipment arrives safely and undamaged at your store.
 * **Factory Warranty and Technical Support**: Core components enjoy long-term original factory warranty coverage. CECLE possesses a robust commercial spare parts system and a professional after-sales engineer team, providing end-to-end technical guidance services for gas source commissioning and routine maintenance.
 
-### 3. Official Procurement and Consultation
+### 2. Official Procurement and Consultation
 
 * 🛒 **Official Direct Purchase Link**: [Click here to order the Commercial gas griddle stainless steel iron plate frying equipment at the CECLE store](https://cecle.net/products/commercial-gas-griddle-stainless-steel-iron-plate-frying)

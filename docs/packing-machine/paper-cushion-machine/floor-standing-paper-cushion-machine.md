@@ -15,8 +15,8 @@ The Floor-Standing Paper Cushion Machine is an automated, eco-friendly void-fill
 * **Model**: Floor-Standing Type
 * **Equipment Positioning**: A fully automatic, eco-friendly paper cushioning system purpose-built for e-commerce fulfillment, express packing, and production-line operations. It rapidly compresses and folds fanfold kraft paper, honeycomb paper, or recycled paper into voluminous, 3D protective pads—replacing traditional bubble wrap and plastic foam with superior shock absorption, compression resistance, and void-fill performance.
 * **Form Factor**:
-  * **【Floor-Standing Mode】**: Mounted on a mobile floor stand with 360° lockable caster wheels, adjustable stand height (1350–1750 mm), an adjustable paper tray, and a 5-level tilt-adjustable head for effortless conveyor-side packing.
-  * **【Desktop Mode (Detachable Head)】**: The machine head can be detached from the floor stand and placed directly on a workbench, adapting flexibly to space-limited packing stations.
+  * **Floor-Standing Mode**: Mounted on a mobile floor stand with 360° lockable caster wheels, adjustable stand height (1350–1750 mm), an adjustable paper tray, and a 5-level tilt-adjustable head for effortless conveyor-side packing.
+  * **Desktop Mode (Detachable Head)**: The machine head can be detached from the floor stand and placed directly on a workbench, adapting flexibly to space-limited packing stations.
 
 ### 2. Applications
 * **Industry Applications**: Widely used across e-commerce warehouses, express logistics, cosmetic gift boxes, health supplements/bottled liquids, books and publishing, hardware tools (such as heavy parts), electronics, and daily consumer goods for carton void filling and cushioning protection.

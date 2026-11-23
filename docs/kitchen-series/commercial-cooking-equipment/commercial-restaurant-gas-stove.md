@@ -142,15 +142,12 @@ Check out the appearance structure, non-premixed stable flame, stainless steel f
 
 ## 6. Commercial Terms & Purchasing Guide
 
-### 1. Restaurant Return on Investment (ROI)
-In high-traffic, high-demand commercial kitchens, a stable and powerful commercial restaurant gas stove (**Commercial restaurant gas stove natural gas liquefied gas general gas cooker**) is a core asset ensuring smooth back-of-house operations. Its high thermal load of 40kw and non-premixed stable flame not only significantly shorten cooking times and lock in food flavors, but also effectively reduce canceled orders and energy waste caused by unstable firepower, rapidly generating profits for the restaurant.
-
-### 2. Logistics, Transportation & After-Sales Warranty
+### 1. Logistics, Transportation & After-Sales Warranty
 
 * **Precision Commercial Equipment Logistics & Delivery**:
   * **Ocean Freight DAP Door-to-Door / Specialized Truck Delivery**: Given the weight and structural characteristics of commercial heavy-duty stoves, factory shipments are reinforced using heavy-duty pressure-resistant outer cartons, full honeycomb board wrapping, and shockproof wooden pallets. We provide professional international logistics services including Delivery at Place (DAP) door-to-door and localized freight options to ensure the heavy equipment arrives safely and intact at your restaurant.
 * **Factory Warranty & Technical Support**: Core components are backed by a long-term original factory warranty. CECLE features a robust commercial spare parts supply chain and a professional after-sales engineering team, providing end-to-end gas source commissioning and routine maintenance technical guidance services.
 
-### 3. Official Purchasing & Consultation
+### 2. Official Purchasing & Consultation
 
 * 🛒 **Official Direct Purchase Link**: [Click here to order Commercial restaurant gas stove natural gas liquefied gas general gas cooker from the official store](https://cecle.net/products/commercial-restaurant-gas-stove-natural-gas-liquefied-gas-general-gas-cooker)
