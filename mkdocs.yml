@@ -311,6 +311,9 @@ nav:
           - Double Chamber Series: packing-machine/commercial-vacuum-packing-machine/commercial-double-chamber-vacuum-packing-machine.md
           - Single Chamber (DZ-400S): packing-machine/commercial-vacuum-packing-machine/commercial-single-chamber-vacuum-packing-machine.md
           - External Vacuum (YUNNA Series): packing-machine/commercial-vacuum-packing-machine/external-vacuum-packing-machine.md
+          - Automatic Thermoforming Vacuum Packaging (DRZ-220/320/420/520): packing-machine/commercial-vacuum-packing-machine/automatic-thermoforming-vacuum-packaging-machine.md
+      - Paper Cushion Machine:
+          - Floor-Standing Paper Cushion Machine: packing-machine/paper-cushion-machine/floor-standing-paper-cushion-machine.md
       - Filling Machine Series:
           - A03 Liquid Filling Machine: packing-machine/filling-machine/a03.md
           - A4 Automatic Liquid Filling Machine: packing-machine/filling-machine/a4-auto-liquid.md
@@ -522,6 +525,13 @@ nav:
           - YC-10 Step-by-Step Water Boiler: kitchen-series/commercial-bubble-tea-equipment/water-boiler.md
       - Portable Refrigerators:
           - 70L Portable Small Refrigerator: kitchen-series/portable-refrigerators/portable-small-refrigerator.md
+      - Commercial Cooking Equipment:
+          - Overview: kitchen-series/commercial-cooking-equipment/commercial-gas-cooking-equipment-series-index.md
+          - Commercial Gas Teppanyaki Griddle: kitchen-series/commercial-cooking-equipment/commercial-gas-griddle.md
+          - Household Double Burner Gas Cooking Stove: kitchen-series/commercial-cooking-equipment/household-double-burner-gas-cooking-stoves.md
+          - Multi-Burner Gas Cooktop with Claypot Rice Stove: kitchen-series/commercial-cooking-equipment/commercial-multi-head-gas-claypot-cooker.md
+          - Blazing Multi-Head Gas Stove: kitchen-series/commercial-cooking-equipment/commercial-multi-head-gas-stove.md
+          - Commercial Restaurant Gas Stove: kitchen-series/commercial-cooking-equipment/commercial-restaurant-gas-stove.md
   - Pharmaceutical Equipment:
       - Capsule Filling Machine:
           - Overview: pharmaceutical-equipment/caspule-filling-machine/capsul-filling-machine-index.md
@@ -544,6 +554,7 @@ nav:
           - TDP-120D Single Punch: pharmaceutical-equipment/tablet-press-machine/tdp-120d-tablet-press-machine.md
           - GZPT Series High-Speed Rotary: pharmaceutical-equipment/tablet-press-machine/gzpt-series-high-speed-rotary-tablet-press-machine.md
           - ZP-33D Rotary Tablet Press Machine: pharmaceutical-equipment/tablet-press-machine/zp-33d-rotary-tablet-press-machine.md
+          - ZP-9A Series Automatic Rotary Tablet Press: pharmaceutical-equipment/tablet-press-machine/zp9a-rotary-tablet-press-machine.md
       - Pill Making Machine:
           - CQZ Series Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-series-pill-making-machine.md
           - CQZ-3-30 Automatic Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-3-30-automatic-pill-making-machine.md
@@ -647,6 +658,8 @@ nav:
           - CO2 Laser Cutting Machine Buying Guide: other-equipment/laser-cutting-machine/laser-cutting-machine-index.md
           - Cabinet CO2 Laser Cutting Machine: other-equipment/laser-cutting-machine/cabinet-co2-laser-cutting-machine.md
           - LCM-6040 Leather Laser Cutting Machine: other-equipment/laser-cutting-machine/lcm-6040-leather-laser-cutting-machine.md
+      - Acrylic Edge Polishing Machine:
+          - TD1000 Acrylic Diamond Edge Polishing Machine: other-equipment/acrylic-edge-polishing-machine/acrylic-diamond-edge-polishing-machine.md
   - Agricultural Machinery:
       - Tiller:
           - Mini Tiller Machine: agricultural-machine/tiller/multifunctional-mini-tiller.md
