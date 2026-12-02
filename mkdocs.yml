@@ -160,6 +160,7 @@ nav:
           - AL-H220 High-Speed Round Bottle: packing-machine/labeling-machine/al-h220-automatic-round.md
           - AL-D220 Double-Sided Labeling: packing-machine/labeling-machine/al-d220-automaitc-twoside.md
           - ABL-220 Flat Paging System: packing-machine/labeling-machine/abl-220-auto-flat-paging-sys.md
+          - DFL-7050 Desktop Semi-Auto Flat Surface: packing-machine/labeling-machine/dfl-7050-manual-flat-labeling-machine.md
       - Tube Filling & Sealing Machine:
           - Overview: packing-machine/tube-sealing-machine/tube-sealing-machine-index.md
           - FW-006 Semi-Auto Tube Filler & Sealer: packing-machine/tube-sealing-machine/fw-006-semi-auto-tube-filling-sealing.md
@@ -532,6 +533,20 @@ nav:
           - Multi-Burner Gas Cooktop with Claypot Rice Stove: kitchen-series/commercial-cooking-equipment/commercial-multi-head-gas-claypot-cooker.md
           - Blazing Multi-Head Gas Stove: kitchen-series/commercial-cooking-equipment/commercial-multi-head-gas-stove.md
           - Commercial Restaurant Gas Stove: kitchen-series/commercial-cooking-equipment/commercial-restaurant-gas-stove.md
+      - Commercial Ice Machines:
+          - Overview: kitchen-series/commercial-ice-machines/commercial-ice-equipment-series-index.md
+          - Snow Ice Dessert Machine & Snowflake Ice Maker: kitchen-series/commercial-ice-machines/commercial-snow-ice-dessert-machine.md
+          - Automatic Split Ice Maker (ICE-450/500/700/1000): kitchen-series/commercial-ice-machines/commercial-split-ice-maker-ice-series.md
+          - Commercial Ice Maker (SF-50 / SF-60): kitchen-series/commercial-ice-machines/ice-maker-machine-making-series.md
+      - Commercial Distillation Equipment:
+          - Overview: kitchen-series/commercial-distillation-equipment/commercial-distillation-equipment-series-index.md
+          - Crystal Tower Multi-Functional Distiller: kitchen-series/commercial-distillation-equipment/crystal-tower-distillation-machine.md
+          - Home / Commercial Distiller (JYJ Series): kitchen-series/commercial-distillation-equipment/home-distillation-machine-series.md
+          - Hydrosol Distiller: kitchen-series/commercial-distillation-equipment/hydrosol-distiller.md
+          - Portable Copper Reflux Distiller: kitchen-series/commercial-distillation-equipment/portable-copper-distiller-separator.md
+          - Column Reflux Distiller (DIM Series): kitchen-series/commercial-distillation-equipment/reflux-distiller-dim-series.md
+      - Stainless Steel Kitchen Worktops:
+          - Commercial 304 Double Work Table (KC Series): kitchen-series/stainless-steel-kitchen-worktops/kitchen-table-kc.md
   - Pharmaceutical Equipment:
       - Capsule Filling Machine:
           - Overview: pharmaceutical-equipment/caspule-filling-machine/capsul-filling-machine-index.md
@@ -555,6 +570,9 @@ nav:
           - GZPT Series High-Speed Rotary: pharmaceutical-equipment/tablet-press-machine/gzpt-series-high-speed-rotary-tablet-press-machine.md
           - ZP-33D Rotary Tablet Press Machine: pharmaceutical-equipment/tablet-press-machine/zp-33d-rotary-tablet-press-machine.md
           - ZP-9A Series Automatic Rotary Tablet Press: pharmaceutical-equipment/tablet-press-machine/zp9a-rotary-tablet-press-machine.md
+          - ZP-17B Rotary Tablet Press: pharmaceutical-equipment/tablet-press-machine/zp-17b-rotary-tablet-machine.md
+          - ZP-5E Series Rotary Tablet Press (5E/7E/9E): pharmaceutical-equipment/tablet-press-machine/zp-5e-rotary-tablet-machine.md
+          - ZP-520-21D Rotary Tablet Press: pharmaceutical-equipment/tablet-press-machine/zp-520-21d-rotary-tablet-press-machine.md
       - Pill Making Machine:
           - CQZ Series Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-series-pill-making-machine.md
           - CQZ-3-30 Automatic Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-3-30-automatic-pill-making-machine.md
@@ -600,6 +618,17 @@ nav:
           - Multi-Stage Weight Sorting Scale: pharmaceutical-equipment/sorting-scale/multi-stage-weight-sorting-scale.md
       - Granulator:
           - GK-25 Dry Granulator: pharmaceutical-equipment/granulator/gk-25-dry-granulator.md
+  - Packaging Materials:
+      - Aluminum Foil:
+          - Overview: packaging-materials/aluminum-foil/pharmaceutical-packaging-ptp-foil-film-rolls-for-blister-packing-machine-index.md
+          - PTP Aluminum Foil Film Roll: packaging-materials/aluminum-foil/ptp-aluminum-foil-film-roll-for-blister-packing-machine.md
+          - PTP Foil Film Rolls (Capsule / Tablet): packaging-materials/aluminum-foil/ptp-foil-film-rolls-aluminum-film-for-blister-packing-machine.md
+      - Rigid PVC Film:
+          - Rigid PVC Blister Packaging Film: packaging-materials/rigid-pvc-film/rigid-pvc-packaging-film-for-automatic-blister-packing-machine.md
+      - Skin Packaging Film:
+          - Overview: packaging-materials/skin-packaging-film/skin-packaging-film-for-skin-packing-machine-index.md
+          - PE Skin Packaging Film: packaging-materials/skin-packaging-film/pe-skin-packaging-film-for-skin-packing-machine.md
+          - PVC Skin Packaging Film: packaging-materials/skin-packaging-film/pvc-skin-packaging-film-for-skin-packing-machine.md
   - Material Handling Equipment:
       - Stacker Series:
           - Overview: material-handling/stacker/stacker-index.md

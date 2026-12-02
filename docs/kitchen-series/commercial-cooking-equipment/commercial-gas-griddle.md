@@ -12,7 +12,7 @@
 
 * **Product Name**: Commercial Stainless Steel Gas Teppanyaki / Gas Teppanyaki Griddle
 * **Official Full Name (Product Title)**: **Commercial gas griddle stainless steel iron plate frying**
-* **Model Name (Model)**: **GB-718 / GB-720 / GB-722**
+* **Model Name (Model)**: **GA-718A / GA-718B / GA-710 / GA-720**
 * **Equipment Type**: Commercial Gas Teppanyaki / Griddle / Teppanyaki Squid Station
 * **Market Positioning**: Specifically engineered for teppanyaki restaurants, burger joints, snack chains, hotels, and commercial catering kitchens. Integrates a high-efficiency gas heating system with a flat, large-area iron plate to meet high-intensity, continuous commercial grilling and frying demands.
 
@@ -33,7 +33,7 @@ The unit achieves efficient operation through the synergy of a commercial gas he
 
 ### 3. Core Value: Why Choose This Equipment?
 
-* **Flexible Multi-Model Adaptability**: Available in various size and power configurations such as GB-718, GB-720, and GB-722, perfectly matching the workflow and spatial layouts of kitchens of different scales.
+* **Flexible Multi-Model Adaptability**: Available in various size and power configurations such as GA-718A, GA-718B, GA-710, and GA-720, perfectly matching the workflow and spatial layouts of kitchens of different scales.
 * **Rapid Food Output & Large-Area Grilling**: The large, flat iron plate accommodates high volumes, allowing chefs to process large batches of burger patties, steaks, or teppanyaki snacks simultaneously, significantly reducing waiting times during peak hours.
 * **Exceptional Durability & Food Safety**: The combination of easy-to-clean premium stainless steel and a thickened iron plate guarantees food hygiene while substantially extending the service life of the equipment.
 
@@ -68,16 +68,15 @@ To ensure this commercial gas teppanyaki operates stably for years and maintains
 
 The following specifications are based on standard parameter configurations for CECLE **Commercial gas griddle stainless steel iron plate frying**:
 
-| Technical Specifications Table | GB-718 Configuration Specifications                          | GB-720 Configuration Specifications                          | GB-722 Configuration Specifications                          |
-| :----------------------------- | :----------------------------------------------------------- | :----------------------------------------------------------- | :----------------------------------------------------------- |
-| **Official Product Full Name** | **Commercial gas griddle stainless steel iron plate frying** | **Commercial gas griddle stainless steel iron plate frying** | **Commercial gas griddle stainless steel iron plate frying** |
-| **Product Model**              | **GB-718**                                                   | **GB-720**                                                   | **GB-722**                                                   |
-| **Body Material**              | Stainless steel + Iron plate                                 | Stainless steel + Iron plate                                 | Stainless steel + Iron plate                                 |
-| **Power**                      | 5.4 kw / 18350 BTU                                           | 8.1 kw / 27525 BTU                                           | 10.8 kw / 36700 BTU                                          |
-| **Number of Burners**          | 2 independent burners                                        | 3 independent burners                                        | 4 independent burners                                        |
-| **Gas Type**                   | LPG / LNG compatible specs                                   | LPG / LNG compatible specs                                   | LPG / LNG compatible specs                                   |
-| **Machine Dimensions**         | 550 * 500 * 400 mm                                           | 750 * 500 * 400 mm                                           | 900 * 500 * 400 mm                                           |
-| **Global Shipping Options**    | **Sea DDP Door-to-Door / Dedicated Truck Freight**           | **Sea DDP Door-to-Door / Dedicated Truck Freight**           | **Sea DDP Door-to-Door / Dedicated Truck Freight**           |
+| Technical Specifications Table | GA-718A Configuration Specifications                         | GA-718B Configuration Specifications                         | GA-710 Configuration Specifications                          | GA-720 Configuration Specifications                          |
+| :----------------------------- | :----------------------------------------------------------- | :----------------------------------------------------------- | :----------------------------------------------------------- | :----------------------------------------------------------- |
+| **Official Product Full Name** | **Commercial gas griddle stainless steel iron plate frying** | **Commercial gas griddle stainless steel iron plate frying** | **Commercial gas griddle stainless steel iron plate frying** | **Commercial gas griddle stainless steel iron plate frying** |
+| **Product Model**              | **GA-718A**                                                  | **GA-718B**                                                  | **GA-710**                                                   | **GA-720**                                                   |
+| **Body Material**              | Stainless steel + Iron plate                                 | Stainless steel + Iron plate                                 | Stainless steel + Iron plate                                 | Stainless steel + Iron plate                                 |
+| **Power / Output**             | Standard Commercial Grade                                    | Standard Commercial Grade                                    | High-Output Commercial Grade                                 | High-Output Commercial Grade                                 |
+| **Weight**                     | 11 kg                                                        | 18 kg                                                        | 40 kg                                                        | 50 kg                                                        |
+| **Gas Type**                   | Liquefied petroleum gas (LPG)                                | Liquefied petroleum gas (LPG)                                | Liquefied petroleum gas (LPG)                                | Liquefied petroleum gas (LPG)                                |
+| **Global Shipping Options**    | **Sea DDP Door-to-Door / Dedicated Truck Freight**           | **Sea DDP Door-to-Door / Dedicated Truck Freight**           | **Sea DDP Door-to-Door / Dedicated Truck Freight**           | **Sea DDP Door-to-Door / Dedicated Truck Freight**           |
 
 *(Note: Commercial high-power gas equipment has specific requirements for exhaust and gas supply pressure. Please verify store kitchen safety codes prior to installation).*
 
@@ -88,7 +87,7 @@ The following specifications are based on standard parameter configurations for 
 * **Q: How should this gas griddle be cleaned and maintained daily?**
   * **A:** After business hours while the griddle is still warm, pour a small amount of water or cleaner, use a scraper and brush to remove grease and food residue, wipe dry, and apply a thin layer of cooking oil to prevent rust. Wipe the stainless steel exterior with a damp cloth.
 * **Q: Does the gas griddle support independent zone temperature control?**
-  * **A:** Yes, depending on the model (such as GB-718, GB-720, GB-722), the unit features 2 to 4 independent gas control knobs, allowing zoned heat adjustment to accommodate simultaneous cooking of multiple ingredients.
+  * **A:** Yes, depending on the model (such as GA-718A, GA-718B, GA-710, GA-720), the unit features independent gas control knobs, allowing zoned heat adjustment to accommodate simultaneous cooking of multiple ingredients.
 
 <script type="application/ld+json">
 {
@@ -108,7 +107,7 @@ The following specifications are based on standard parameter configurations for 
       "name": "Does the gas griddle support independent zone temperature control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, depending on the model (such as GB-718, GB-720, GB-722), the unit features 2 to 4 independent gas control knobs, allowing zoned heat adjustment to accommodate simultaneous cooking of multiple ingredients."
+        "text": "Yes, depending on the model (such as GA-718A, GA-718B, GA-710, GA-720), the unit features independent gas control knobs, allowing zoned heat adjustment to accommodate simultaneous cooking of multiple ingredients."
       }
     }
   ]
