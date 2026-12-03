@@ -1,12 +1,22 @@
 name: Auto Translate
 
 on:
+  # 1) 有新文档提交时触发一次（只做一小批，不会跑满 6 小时）
   push:
     branches:
       - main
     paths:
       - 'docs/**/*.md'
 
+  # 2) 定时续跑：每 2 小时自动捡起剩下的队列，慢慢补齐历史欠账
+  #    GitHub 的 cron 用 UTC；这里只关心"每 2 小时一次"，整点即可
+  schedule:
+    - cron: '0 */2 * * *'
+
+  # 3) 手动运行：Actions 页面点 "Run workflow" 立即跑一批（用于补历史欠账）
+  workflow_dispatch:
+
+# 串行排队，不并发；正在跑的不会被新触发的取消
 concurrency:
   group: translation-queue
   cancel-in-progress: false
@@ -15,6 +25,13 @@ jobs:
   translate:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
+    # 单次任务硬上限。脚本内部预算 40 分钟，留 15 分钟给提交
+    timeout-minutes: 55
+    env:
+      # 单次运行时间预算（分钟）：到点干净退出并提交，避免被 6 小时强制取消
+      MAX_RUNTIME_MIN: '40'
+      # 单次最多处理几篇英文源（每篇 13 种语言）；0 = 只按时间预算
+      MAX_FILES: '8'
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,13 +55,15 @@ jobs:
         run: |
           python translate.py
 
-      # 🌟 核心修复 2：提交前再次合并云端最新的修改
+      # 即使上面的翻译步骤中途出错，也要把已经翻好的文件提交上去
       - name: Rebase latest changes
+        if: always()
         run: |
           git fetch origin main
           git rebase origin/main || true
 
       - name: Commit and push translated files
+        if: always()
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "docs: auto translate markdown files via DeepSeek"
