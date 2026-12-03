@@ -1,0 +1,92 @@
+name: Auto Translate Chain
+
+# =====================================================================
+# 作用：让翻译「自己接着跑下一批」，完全不依赖 GitHub 的定时器。
+#
+# 背景（2026-12-03）：
+#   这个仓库的 schedule 从来没成功派发过一次（历史 127 次运行全是 push 触发）。
+#   12-03 10:43 加上 cron 后，11:00 / 11:37 两班都没有出现，等 20 分钟仍无影。
+#   GitHub 的定时调度本身是 best-effort，高峰期会丢班次，靠它补 172 篇欠账不可靠。
+#
+# 机制：
+#   每当 "Auto Translate" 这个 workflow 跑完一次且成功，本 workflow 就被触发，
+#   检查队列还剩多少 —— 还有活就通过 REST API 再派发一次 translate.yml。
+#   workflow_run 事件不受 "GITHUB_TOKEN 推送不触发 workflow" 的限制，所以链能接上。
+#
+# 两道刹车（防止无限空转、防止反复失败烧 API）：
+#   1. 队列剩余 = 0 → 不再派发（活干完了就停）
+#   2. 上一批没有产生新提交（advanced = 0）→ 不再派发
+#      说明这批一条都没翻出来（大概率接口异常），继续派发只会白烧钱，停下来等人看
+# =====================================================================
+
+on:
+  workflow_run:
+    workflows: ["Auto Translate"]
+    types: [completed]
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  chain:
+    # 只有上一批成功结束才接力；失败就停，避免把同一个错误重试一整夜
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Count remaining work
+        id: q
+        run: |
+          # 上一批是否真的产出了提交（main 是否在它起跑的提交之后往前走了）
+          ADV=$(git rev-list --count ${{ github.event.workflow_run.head_sha }}..origin/main 2>/dev/null || echo 0)
+          echo "advanced=$ADV" >> "$GITHUB_OUTPUT"
+
+          REMAIN=$(python count_missing.py)
+          echo "remaining=$REMAIN" >> "$GITHUB_OUTPUT"
+          python count_missing.py -v
+          echo "上一批新增提交数: $ADV"
+          echo "队列剩余条目: $REMAIN"
+
+      - name: Dispatch next batch
+        if: steps.q.outputs.remaining != '0' && steps.q.outputs.advanced != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "队列还有 ${{ steps.q.outputs.remaining }} 条，派发下一批..."
+          code=$(curl -s -o /tmp/resp.json -w "%{http_code}" -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/translate.yml/dispatches" \
+            -d '{"ref":"main"}')
+          echo "HTTP $code"
+          cat /tmp/resp.json || true
+          if [ "$code" != "204" ]; then
+            echo "::error::派发失败（HTTP $code），看一下是不是权限不够（需要 Actions: write）"
+            exit 1
+          fi
+
+      - name: Write summary
+        if: always()
+        run: |
+          {
+            echo "## 翻译队列接力"
+            echo ""
+            echo "| 项目 | 值 |"
+            echo "|---|---|"
+            echo "| 上一批新增提交数 | ${{ steps.q.outputs.advanced }} |"
+            echo "| 队列剩余条目 | ${{ steps.q.outputs.remaining }} |"
+            echo "| 是否派发下一批 | ${{ steps.q.outputs.remaining != '0' && steps.q.outputs.advanced != '0' }} |"
+          } >> "$GITHUB_STEP_SUMMARY"
