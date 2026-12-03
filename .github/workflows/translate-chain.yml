@@ -60,7 +60,7 @@ jobs:
           echo "队列剩余条目: $REMAIN"
 
       - name: Dispatch next batch
-        if: steps.q.outputs.remaining != '0' && steps.q.outputs.advanced != '0'
+        if: "steps.q.outputs.remaining != '0' && steps.q.outputs.advanced != '0'"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
