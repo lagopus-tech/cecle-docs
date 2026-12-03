@@ -288,6 +288,18 @@ def read_source(path):
     return raw.decode('utf-8', 'replace').replace('\r\n', '\n')
 
 
+def write_step_summary(lines):
+    """把本次结果写进 Actions 运行摘要，点开 run 就能看到，不用翻日志。"""
+    path = os.environ.get('GITHUB_STEP_SUMMARY')
+    if not path:
+        return
+    try:
+        with open(path, 'a', encoding='utf-8') as f:
+            f.write('\n'.join(lines) + '\n')
+    except Exception as e:
+        print(f"[WARN] 写运行摘要失败: {e}")
+
+
 def main():
     docs_dir = "docs"
     if not os.path.exists(docs_dir):
@@ -391,6 +403,7 @@ def main():
             break
 
     elapsed = (time.time() - start) / 60
+    remain = max(total_missing - done, 0)
     print("\n" + "=" * 56)
     print(f"本次完成 {done} 条译文 / {files_done} 篇，用时 {elapsed:.1f} 分钟")
     if stop_reason:
@@ -401,9 +414,23 @@ def main():
             print(f"  - {p.replace(os.sep, '/')}  [{why}]")
         if len(failed) > 10:
             print(f"  ... 其余 {len(failed) - 10} 项")
-    remain = sum(len(l) for _, l in pending) - done
-    print(f"队列里还剩约 {max(remain, 0)} 条，下一次运行继续。")
+    print(f"队列里还剩约 {remain} 条，下一次运行继续。")
     print("=" * 56)
+
+    # 写进 Actions 运行摘要（点开 run 第一屏就能看到进度）
+    lines = [
+        "## 本次翻译",
+        "",
+        f"- 完成：**{done} 条**译文（{files_done} 篇）",
+        f"- 用时：{elapsed:.1f} 分钟",
+        f"- 队列剩余：**{remain} 条**（全站共 {total_missing} 条欠账）",
+    ]
+    if stop_reason:
+        lines.append(f"- 收工原因：{stop_reason}，下次运行自动接上")
+    if failed:
+        lines.append(f"- 未完成 {len(failed)} 项，详见日志")
+    lines += ["", "> 下一批由定时任务自动触发，无需手动操作。"]
+    write_step_summary(lines)
     return 0
 
 
