@@ -143,7 +143,7 @@ To maintain structural stability, kitchen personnel safety, and compliance with 
 
 ---
 
-## V. Video Demonstration & Operational Reference
+## 4. Video Demonstration & Operational Reference
 
 To explore the structural engineering, tool-free quick assembly, and heavy load performance of our commercial 304 stainless steel double work tables, watch the demonstration video below:
 
@@ -153,15 +153,15 @@ To explore the structural engineering, tool-free quick assembly, and heavy load 
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade & Ordering Terms
 
 * **Engineering & Dimensional Customization**: Standard lengths range from 100 cm to 180 cm. We also accommodate custom OEM engineering orders including integrated backsplashes, pre-cut sink cutouts, heavy-duty swivel casters, or custom length/width/height specifications.
 * **Quality Assurance**: Every unit undergoes strict load-bearing tests and salt-spray corrosion quality inspections, backed by factory warranty coverage and replacement hardware support.
 * **Global Logistics & Delivery**: Worldwide door-to-door delivery with real-time freight and duties calculated at checkout:
-  * **Economy Ocean Freight to Door (By sea to door)**: Approx. 45–60 days, highly cost-effective for multi-unit restaurant fit-outs and bulk procurement;
-  * **Express Air Freight to Door (By express to door)**: Approx. 7–14 days, suited for fast-track grand openings and emergency replacements;
+  * **Economy Ocean Freight to Door (By sea to door)**: Highly cost-effective for multi-unit restaurant fit-outs and bulk procurement;
+  * **Express Air Freight to Door (By express to door)**: Suited for fast-track grand openings and emergency replacements;
   * Packaged in reinforced, impact-resistant corrugated shipping cartons with heavy edge guards to prevent transit dings and scratches.
 
 ### Get a Quote & Order Online

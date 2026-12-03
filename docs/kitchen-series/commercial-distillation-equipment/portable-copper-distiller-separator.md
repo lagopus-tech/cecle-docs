@@ -50,7 +50,7 @@ The unit integrates **"Rapid Clad-Bottom Boiling + Red Copper Catalytic Desulfur
 
 * **Catalytic Refinement Drives Retail Premiums**: Unlike inert stainless steel, pure copper chemically removes sulfur compounds from fruit brandies, whiskies, and hydrosols, resulting in rounder, smoother spirits and cleaner floral notes that command higher market prices.
 * **Bundled Separator Reduces Capital Expenditure**: Includes an integrated oil-water separator, eliminating the need to purchase external laboratory glassware and allowing immediate commercial-grade separation out of the box.
-* **Universal Heat Utility & Extended Service Life**: Compatible with induction cooktops for safe indoor use as well as high-heat outdoor gas burners. Heavy-gauge T2 copper and 304 stainless steel construction provide long-term impact resistance, asset retention, and high commercial ROI.
+* **Universal Heat Utility & Extended Service Life**: Compatible with induction cooktops for safe indoor use as well as high-heat outdoor gas burners. Heavy-gauge T2 copper and 304 stainless steel construction provide long-term impact resistance and asset retention.
 
 ---
 
@@ -156,7 +156,7 @@ To maintain airtight performance, prevent thermal burns, and ensure high distill
 
 ---
 
-## V. Video Demonstration & Operational Reference
+## 4. Video Demonstration & Operational Reference
 
 To view the copper column assembly, catalytic reflux process, cooling circulation loop, and essential oil separator operation, watch the demonstration video below:
 
@@ -166,16 +166,16 @@ To view the copper column assembly, catalytic reflux process, cooling circulatio
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade & Ordering Terms
 
 * **5 Capacity Options & 4 Column Configurations**: Available in 15L, 25L, 33L, 50L, and 70L capacities, with All-Copper, Half-Copper, Hollow, or Stainless column internals. Units ship complete with the essential oil separator and water circulation kit for immediate operation.
 * **Quality Assurance**: Manufactured to international food-contact sanitary standards. Every unit undergoes airtightness pressure testing and corrosion checks, supported by standard warranties and spare parts support.
 * **Global Logistics & Delivery**: Door-to-door worldwide shipping with real-time freight and tax calculations at checkout:
-  * **International Express Air to Door (By Express)**: Approx. 7–12 days delivery, ideal for urgent commercial schedules and trial batches;
-  * **US Ocean Freight + Express Delivery (Ocean+Express US)**: Approx. 20–30 days delivery to the United States, cost-effective for bulk unit procurement;
-  * **China-Europe Container Express (Truck/Train to EU)**: Approx. 20–35 days to Europe with customs clearance and duties included;
+  * **International Express Air to Door (By Express)**: Ideal for urgent commercial schedules and trial batches;
+  * **US Ocean Freight + Express Delivery (Ocean+Express US)**: Cost-effective for bulk unit procurement in the United States;
+  * **China-Europe Container Express (Truck/Train to EU)**: Delivered to Europe with customs clearance and duties included;
   * Packaged in reinforced shock-absorbing honeycomb cartons with custom internal foam inserts to prevent transit damage.
 
 ### Get a Quote & Order Online

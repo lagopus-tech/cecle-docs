@@ -46,7 +46,7 @@ The system operates on **"Atmospheric/Micro-Pressure Evaporation + Column Phase 
 
 * **Comprehensive 7-Tier Capacity Scaling**: Spanning from 6L to 98L, this series supports applications from desktop trials and boutique workshop demonstrations to high-yield commercial batch production.
 * **Fractionation Column Purity Upgrade**: The reflux column eliminates the harsh fusel oils and pungent sulfur notes common to basic pot stills, resulting in rounder, smoother craft spirits (whiskey/brandy) and cleaner, more delicate floral hydrosols.
-* **Zero Infrastructure Electrical Costs**: Operates on standard existing kitchen induction cookers or gas ranges without requiring expensive three-phase power retrofitting, keeping capital expenditure low and shortening payback timelines.
+* **Zero Infrastructure Electrical Costs**: Operates on standard existing kitchen induction cookers or gas ranges without requiring expensive three-phase power retrofitting, keeping capital expenditure low.
 
 ---
 
@@ -154,7 +154,7 @@ To maintain airtight performance, prevent steam scalding, and guarantee pure dis
 
 ---
 
-## V. Video Demonstration & Operational Reference
+## 4. Video Demonstration & Operational Reference
 
 To view the assembly of the reflux column, the cooling water circuit, botanical loading, and the separation of pure essential oil from floral hydrosol, watch the demonstration video below:
 
@@ -164,16 +164,16 @@ To view the assembly of the reflux column, the cooling water circuit, botanical 
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade & Ordering Terms
 
 * **Comprehensive 7-Tier Capacity Selection**: Ranging from 6L to 98L to cover home use, retail sampling, and commercial workshop scaling. Units ship complete with necessary accessories (submersible pump, steaming rack, reflux column, separator kit) for out-of-the-box operation.
 * **Quality Assurance**: Manufactured to international food-contact safety standards. Every unit undergoes factory pressure testing and corrosion checks, supported by standard warranties and spare parts availability.
 * **Global Logistics & Delivery**: Door-to-door worldwide shipping with real-time freight and duties calculated at checkout:
-  * **International Express Air to Door (By Express)**: Approx. 7–12 days delivery, ideal for urgent commercial schedules and trial batches;
-  * **Ocean Freight + Express Delivery (Ocean+Express US)**: Approx. 20–30 days delivery to the United States, cost-effective for bulk unit procurement;
-  * **Rail/Truck Freight + Express Delivery (Truck+Express EU)**: Approx. 20–28 days to Europe with customs clearance and duties included;
+  * **International Express Air to Door (By Express)**: Ideal for urgent commercial schedules and trial batches;
+  * **Ocean Freight + Express Delivery (Ocean+Express US)**: Cost-effective for bulk unit procurement in the United States;
+  * **Rail/Truck Freight + Express Delivery (Truck+Express EU)**: Delivered to Europe with customs clearance and duties included;
   * Packaged in reinforced shock-absorbing honeycomb cartons with custom internal foam inserts to prevent transit damage.
 
 ### Get a Quote & Order Online

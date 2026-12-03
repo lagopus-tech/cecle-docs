@@ -67,7 +67,7 @@ A: There are three main reasons. Please troubleshoot accordingly:
 
 ### 4.3 Logistics & Delivery
 **Q: How is the shipping arranged for bulk orders over 100KG? Does it include customs clearance?**
-A: Bulk orders default to the "Sea + Truck Delivery to Door (30-40 days)" service. This is a **double-clearance, tax-included (DDP)** hassle-free service. Customers do not need to handle complex customs procedures; they simply wait for the truck to unload at their facility.
+A: Bulk orders default to the "Sea + Truck Delivery to Door" service. This is a **double-clearance, tax-included (DDP)** hassle-free service. Customers do not need to handle complex customs procedures; they simply wait for the truck to unload at their facility.
 
 ---
 

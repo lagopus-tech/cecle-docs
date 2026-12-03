@@ -26,7 +26,7 @@ Pharmaceutical Packaging PTP Aluminum Foil Film Rolls are premium, medical-grade
 | Width Options | **10cm** (3.93") / **15cm** (5.9") / **18cm** (7.08") / **20cm** (7.87") / **25cm** (9.84") |
 | Purchase Quantity | 100 KG / 200 KG / 500 KG |
 | Surface Treatment | Plain foil (silver without printing), smooth and clean surface; custom printing available by contacting customer service |
-| Shipping Method | Ship it by sea+truck delivery to your door (30-40 days arrival) |
+| Shipping Method | Ship it by sea+truck delivery to your door |
 
 ## 4. Application & Operation Process (With Blister Machine)
 1. **Loading:** Install the PTP aluminum foil roll on the unwinding shaft of the blister packaging machine and secure it with an air expansion shaft or mechanical shaft.
@@ -38,7 +38,7 @@ Pharmaceutical Packaging PTP Aluminum Foil Film Rolls are premium, medical-grade
 ### Sales Suggestions
 1. **Cross-selling:** Highly recommended to customers who have purchased our "Blister Packaging Machine." Ordering it together as an essential startup consumable can effectively increase the average order value.
 2. **Confirm Machine Parameters:** Before selling, be sure to have the customer confirm their current packaging machine's **maximum roll width** and **heat-sealing area** to recommend the most suitable width (10cm-25cm).
-3. **Bulk Procurement Guidance:** Since sea freight to door takes 30-40 days, it is recommended to guide end-factory customers to plan their inventory well. Purchasing in tiers of 200KG or 500KG helps amortize freight costs and secure a better unit price.
+3. **Bulk Procurement Guidance:** Since sea freight to door involves a long transit, it is recommended to guide end-factory customers to plan their inventory well. Purchasing in tiers of 200KG or 500KG helps amortize freight costs and secure a better unit price.
 4. **Custom Printing Compliance Reminder:** For customers needing Logo printing, sales reps must inform them in advance to prepare the **Letter of Authorization for the design** and **design drawings**, avoiding future intellectual property disputes.
 
 ### FAQ
@@ -46,13 +46,13 @@ Pharmaceutical Packaging PTP Aluminum Foil Film Rolls are premium, medical-grade
 A1: The width depends on the molding size of your blister packaging machine. For example, if your mold width is 140mm, you should choose a 15cm (150mm) wide film roll to leave allowances for edge sealing and film feeding.
 
 **Q2: Can we print our company Logo on this aluminum foil?**
-A2: The products currently displayed and available for direct purchase are "plain foil" (pure silver without printing), best suited for factories that do not require special layouts or are just starting out. **If you need custom Logo printing or patterns (color printing), please contact our customer service for a detailed quote. Note: Custom printing requires you to provide an 【Authorization Letter】 for the design and 【High-Definition Design Drawings】 (such as AI/PDF vector formats).**
+A2: The products currently displayed and available for direct purchase are "plain foil" (pure silver without printing), best suited for factories that do not require special layouts or are just starting out. **If you need custom Logo printing or patterns (color printing), please contact our customer service for a detailed quote. Note: Custom printing requires you to provide an "Authorization Letter" for the design and "High-Definition Design Drawings" (such as AI/PDF vector formats).**
 
 **Q3: Why is the Minimum Order Quantity (MOQ) 100KG?**
 A3: As an industrial-grade packaging material, machine slitting and coating require a certain basic run volume. 100KG meets the production needs of small and medium-sized pharmaceutical/healthcare enterprises for a period of time and offers the best cost-effectiveness in ocean freight logistics.
 
 **Q4: Does the shipping include customs clearance?**
-A4: Yes, the default option for this product is "Ship it by sea+truck delivery to your door (30-40days)", which is usually a double-clearance, tax-included door-to-door service. Customers simply need to wait for unloading at their factory.
+A4: Yes, the default option for this product is "Ship it by sea+truck delivery to your door", which is usually a double-clearance, tax-included door-to-door service. Customers simply need to wait for unloading at their factory.
 
 <script type="application/ld+json">
 {
@@ -88,7 +88,7 @@ A4: Yes, the default option for this product is "Ship it by sea+truck delivery t
       "name": "Does the shipping include customs clearance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, the default option for this product is 'Ship it by sea+truck delivery to your door (30-40days)', which is usually a double-clearance, tax-included door-to-door service. Customers simply need to wait for unloading at their factory."
+        "text": "Yes, the default option for this product is 'Ship it by sea+truck delivery to your door', which is usually a double-clearance, tax-included door-to-door service. Customers simply need to wait for unloading at their factory."
       }
     }
   ]
@@ -96,7 +96,7 @@ A4: Yes, the default option for this product is "Ship it by sea+truck delivery t
 </script>
 
 ## 6. Media & Materials
-<iframe width="1105" height="622" src="https://www.youtube.com/embed/qadfGV9jmIg" title="How to pack capsules，automatic blister packing machine" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="1105" height="622" src="https://www.youtube.com/embed/qadfGV9jmIg" title="How to pack capsules, automatic blister packing machine" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 * **🎬 Operation Video:** [https://youtu.be/qadfGV9jmIg](https://www.youtube.com/watch?v=qadfGV9jmIg)
 
 ### Request a Quote & Purchase

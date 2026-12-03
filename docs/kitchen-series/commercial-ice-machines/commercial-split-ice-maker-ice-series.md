@@ -40,7 +40,7 @@ The unit utilizes an automated thermodynamic sequence of **"Pressurized Uniform 
 
 * **Peak Rush-Hour Dual Guarantee: Massive Daily Output + Extra-Large Reserve**: Daily outputs from 250kg to 500kg paired with an extra-large modular bin allow staff to build massive ice reserves during off-peak hours, completely eliminating "out-of-ice" crises during evening rushes.
 * **Crystal-Clear, Rock-Solid, Slow-Melting Square Ice**: High density and structural hardness significantly reduce melting and dilution rates, preserving the authentic balance of premium spirits, cocktails, and crafted iced teas.
-* **Superior Energy Efficiency and Minimal Downtime**: Proven industrial refrigeration paired with high-efficiency air cooling minimizes kilowatt consumption per pound of ice, delivering rapid payback on capital investment.
+* **Superior Energy Efficiency and Minimal Downtime**: Proven industrial refrigeration paired with high-efficiency air cooling minimizes kilowatt consumption per pound of ice, reducing operating costs throughout the equipment's service life.
 
 ---
 
@@ -140,7 +140,7 @@ To guarantee personnel safety, smooth machine operation, and strict adherence to
 
 ---
 
-## V. Video Demonstration and Operation Reference
+## 4. Video Demonstration and Operation Reference
 
 To intuitively observe the rapid ice forming, automated harvesting cycle, and high-capacity modular storage bin of this split commercial ice maker, please watch the demonstration video below:
 
@@ -150,7 +150,7 @@ To intuitively observe the rapid ice forming, automated harvesting cycle, and hi
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade and Ordering Terms
 

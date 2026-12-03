@@ -29,8 +29,8 @@ The Rigid PVC Blister Packaging Film is a premium-grade thermoforming material s
 | Packaging Format | Roll |
 | **Customized Size** | Supports customization of other thicknesses and widths |
 | Customization MOQ | **500 KG** |
-| Shipping Method (Small qty/Samples) | Ship it by express 7-10 days, DAP term |
-| Shipping Method (Bulk/Large qty) | Ship it by sea+truck delivery to your door 35-55 days, DAP term |
+| Shipping Method (Small qty/Samples) | Ship it by express, DAP term |
+| Shipping Method (Bulk/Large qty) | Ship it by sea+truck delivery to your door, DAP term |
 
 ## 4. Operation & Process Workflow (On Blister Packaging Machines)
 1. **Material Unwinding:** Install the PVC roll onto the unwinding shaft of the automatic blister packaging machine.
@@ -43,7 +43,7 @@ The Rigid PVC Blister Packaging Film is a premium-grade thermoforming material s
 ## 5. Sales Suggestions & FAQ
 ### Sales Suggestions
 1. **Confirm Machine Parameters:** Before customers place an order, always confirm the maximum film width supported by their blister packaging machine and the PVC thickness required by their mold (usually 0.25mm or 0.3mm) to avoid purchasing the wrong size.
-2. **Logistics Cost Guidance:** PVC film is a heavy/bulky product. For customers buying a single roll (approx. 17kg) for testing, recommend Express shipping (7-10 days). For bulk purchases (e.g., reaching the 500kg customized MOQ), strongly guide customers to choose "Sea Freight + Truck Delivery (DAP)" (35-55 days) to significantly reduce comprehensive procurement costs.
+2. **Logistics Cost Guidance:** PVC film is a heavy/bulky product. For customers buying a single roll (approx. 17kg) for testing, recommend Express shipping. For bulk purchases (e.g., reaching the 500kg customized MOQ), strongly guide customers to choose "Sea Freight + Truck Delivery (DAP)" to significantly reduce comprehensive procurement costs.
 3. **Cross-Selling:** Customers purchasing PVC film usually also need PTP medical aluminum foil. Always ask if they require matching foil for a complete packaging solution.
 
 ### FAQ
@@ -101,7 +101,7 @@ A4: DAP (Delivered at Place) means we are responsible for shipping the goods to 
 </script>
 
 ## 6. Media & Materials
-<iframe width="1065" height="599" src="https://www.youtube.com/embed/qadfGV9jmIg" title="How to pack capsules，automatic blister packing machine" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="1065" height="599" src="https://www.youtube.com/embed/qadfGV9jmIg" title="How to pack capsules, automatic blister packing machine" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 * **🎬 Machine Operation Video:** [https://youtu.be/qadfGV9jmIg](https://www.youtube.com/watch?v=qadfGV9jmIg)
 
 ### Request a Quote & Purchase

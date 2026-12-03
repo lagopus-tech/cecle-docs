@@ -34,7 +34,7 @@ The High Quality Ductile PE Skin Packaging Film by CECLE is a premium, eco-frien
 | Available Thickness | 0.15mm / 150μm, 0.20mm / 200μm, 0.25mm / 250μm |
 | Standard Width | 450mm / 18" (Suitable for regular small and medium-sized machines like SP-390), 610mm / 24" (Suitable for large workbench machines) |
 | Sales Weight | 40kg / Roll (1 Roll 40kg) |
-| Logistics & Delivery | Sea freight door-to-door (16-23 days) / International express door-to-door (7-15 days) |
+| Logistics & Delivery | Sea freight door-to-door / International express door-to-door |
 
 ---
 
@@ -54,7 +54,7 @@ The High Quality Ductile PE Skin Packaging Film by CECLE is a premium, eco-frien
 ### Sales Suggestions
 1. **Complete Machine Package Sales:** When recommending vacuum skin packaging machines like the **SP-390** to customers, synchronously quote the PE skin film as a core consumable package (the 450mm width perfectly matches the side workbench size of the SP-390) to increase the average order value and customer repurchase rate.
 2. **Eco-friendly & Cold Resistance Scenarios:** If the customer's products are exported to Europe and America (where PVC is restricted) or need to be stored and transported in low-temperature environments, prioritize recommending **PE skin film**. Its low-temperature resistance and environmental attributes are vastly superior to ordinary PVC film.
-3. **Transportation Scheme Recommendation:** If customers urgently need to test a machine or replenish stock, recommend **express door-to-door (7-15 days)**; if it is for regular batch stocking, strongly recommend **sea freight door-to-door (16-23 days)** to significantly reduce the logistics cost of heavy goods.
+3. **Transportation Scheme Recommendation:** If customers urgently need to test a machine or replenish stock, recommend **express door-to-door**; if it is for regular batch stocking, strongly recommend **sea freight door-to-door** to significantly reduce the logistics cost of heavy goods.
 
 ### FAQ
 **Q1: How to choose different thicknesses of PE skin film?**

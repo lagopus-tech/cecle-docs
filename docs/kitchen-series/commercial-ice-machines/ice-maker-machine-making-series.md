@@ -127,7 +127,7 @@ To maintain worker safety, extend compressor and pump longevity, and preserve st
 
 ---
 
-## V. Video Demonstration and Operation Reference
+## 4. Video Demonstration and Operation Reference
 
 If you wish to intuitively understand the automated ice-making process and the efficient operation of the machine, please watch the video below:
 
@@ -139,13 +139,13 @@ If you wish to intuitively understand the automated ice-making process and the e
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade and Ordering Terms
 
 * **Voltage Customization**: Supports standard commercial voltage options, fully meeting the kitchen electricity requirements of different countries and regions.
 * **Quality Assurance**: The whole machine is made of high-quality materials, with stable and reliable quality, ensuring a long commercial service life and service quality.
-* **Logistics and Delivery**: All shipping and tax fees are calculated at checkout. Door-to-door sea shipping is supported in some regions. The specific logistics cycle and shipping costs are subject to the checkout or customer service quotation.
+* **Logistics and Delivery**: All shipping and tax fees are calculated at checkout. Door-to-door sea shipping is supported in some regions. The specific logistics options and shipping costs are shown at checkout.
 
 ### Get a Quote and Purchase
 

@@ -78,9 +78,9 @@ A: Yes. The thicker the film (e.g., PE 0.25mm), the more heat it needs to absorb
 **Q: How heavy and how long is a roll of film?**
 A: Whether it's PVC or PE, the standard pricing unit on our official website is 1 Roll, with a gross weight of about **40 KG** per roll. The roll diameter is about 310mm. The length varies depending on the thickness (e.g., a roll of PVC 0.06mm is about 700 meters long).
 
-**Q: How long does it take to receive the goods after placing an order?**
+**Q: What shipping methods are available?**
 A: Consumables are heavy goods, and we offer two door-to-door solutions:
-1. **International Express (Door-to-Door):** About 7-15 days, suitable for urgent orders for machine testing or emergency replenishment.
-2. **Sea Freight (Door-to-Door):** About 16-45 days (depending on the region). **The shipping cost is significantly reduced, highly recommended for customers during regular bulk stocking.**
+1. **International Express (Door-to-Door):** Suitable for urgent orders for machine testing or emergency replenishment.
+2. **Sea Freight (Door-to-Door):** **The shipping cost is significantly reduced, highly recommended for customers during regular bulk stocking.**
 
 --

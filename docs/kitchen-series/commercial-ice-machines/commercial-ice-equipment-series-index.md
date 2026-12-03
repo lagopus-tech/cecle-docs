@@ -108,12 +108,12 @@ Choose the right ice equipment configuration based on your beverage menu, daily 
 ### Choose the Compact Cube Ice Maker (SF-50 / SF-60) if:
 1. **Your daily ice requirement is steady and moderate (under 60kg / 130lbs per day):** You operate a boutique coffee bar, small milk tea kiosk, or neighborhood restaurant.
 2. **Floor and counter space are at a premium:** You need an all-in-one footprint that fits underneath commercial counters or behind cramped bars.
-3. **You want an affordable, turnkey entry point:** You want to break free from buying retail bagged ice with minimal capital expense (starting from $650 USD).
+3. **You want an affordable, turnkey entry point:** You want to break free from buying retail bagged ice with minimal capital expense.
 
 ### Choose the Snow Ice Dessert Machine (MM Series) if:
 1. **Your core menu focuses on shaved desserts, bingsu, or craft snow ice:** You need to produce ultra-fine, silky, melt-in-the-mouth texture that standard ice shavers cannot match.
 2. **You want to bypass the freezer-block preparation bottleneck:** You want to pour fresh milk, tea, or juice directly into the hopper and dispense fresh shaved ice instantly on demand.
-3. **High profit margins are your operational target:** Specialty snow ice desserts command high retail margins ($6–$12 per bowl) with minimal base ingredient costs.
+3. **High profit margins are your operational target:** Specialty snow ice desserts command high retail margins with minimal base ingredient costs.
 
 ### Choose the Split High-Capacity Ice Maker (ICE Series) if:
 1. **Your business faces intense, concentrated rush hours:** You operate a bustling bar, nightclub, KTV venue, or seafood restaurant requiring hundreds of pounds of ice within a few hours.

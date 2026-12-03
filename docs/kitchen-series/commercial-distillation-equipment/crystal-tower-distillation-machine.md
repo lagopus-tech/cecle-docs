@@ -151,7 +151,7 @@ To maintain operator safety, prevent glass impact damage, and yield pure distill
 
 ---
 
-## V. Video Demonstration & Operational Reference
+## 4. Video Demonstration & Operational Reference
 
 To see the visual distillation process, internal copper reflux action, cooling loop setup, and essential oil/hydrosol separation, watch the video demonstration below:
 
@@ -161,15 +161,15 @@ To see the visual distillation process, internal copper reflux action, cooling l
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade & Ordering Terms
 
 * **Flexible Configurations**: Available in 20L, 35L, and 50L volumes with your choice of All-Copper or Hollow Crystal Column configurations. Units ship complete with necessary accessories for straightforward setup.
 * **Quality Commitment & Protective Packaging**: Built to food-grade sanitary standards. Crystal glass columns are protected in custom shock-absorbing foam packaging, backed by shipping replacement guarantees and spare parts support.
 * **Global Logistics & Delivery**: Door-to-door worldwide delivery with real-time freight and duty calculation at checkout:
-  * **International Express Air to Door (By Express)**: Approx. 7–14 days delivery, suited for urgent retail launches and pilot runs;
-  * **US Ocean Freight to Door (By sea to door about 20–35 days only USA)**: Cost-effective bulk option with customs clearance and local delivery included;
+  * **International Express Air to Door (By Express)**: Suited for urgent retail launches and pilot runs;
+  * **US Ocean Freight to Door (By sea to door, USA only)**: Cost-effective bulk option with customs clearance and local delivery included;
   * International tracking numbers provided for complete transit visibility.
 
 ### Get a Quote & Order Online

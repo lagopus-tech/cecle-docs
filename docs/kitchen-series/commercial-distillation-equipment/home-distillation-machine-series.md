@@ -149,7 +149,7 @@ To maintain system airtightness, prevent burn injuries, and ensure high distilla
 
 ---
 
-## V. Video Demonstration & Operational Reference
+## 4. Video Demonstration & Operational Reference
 
 To view the setup of the water circulation loop, botanical loading, heating extraction procedure, and essential oil/hydrosol separation performance, watch the demonstration video below:
 
@@ -159,16 +159,16 @@ To view the setup of the water circulation loop, botanical loading, heating extr
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade & Ordering Terms
 
 * **Comprehensive Model Range**: Available in four standard volume capacities (12L, 22L, 35L, 50L) to support applications from desktop trial runs to commercial workshop production. Units arrive complete with essential accessories for out-of-the-box operation.
 * **Quality Assurance**: Every unit undergoes pressure airtightness testing and food-contact material inspection before shipment, backed by factory warranty coverage and long-term replacement parts support.
 * **Global Logistics & Delivery**: Door-to-door worldwide shipping with real-time freight and tax calculations at checkout:
-  * **International Express Air to Door (By Express)**: Approx. 7–12 days delivery, ideal for urgent production timelines and pilot runs;
-  * **Ocean Freight + Local Express Delivery (Ocean+Express US)**: Approx. 20–30 days delivery to the United States, cost-effective for bulk shipments;
-  * **Rail/Truck Freight + Express Delivery (Truck+Express EU)**: Approx. 20–28 days to Europe with customs clearance and taxes included;
+  * **International Express Air to Door (By Express)**: Ideal for urgent production timelines and pilot runs;
+  * **Ocean Freight + Local Express Delivery (Ocean+Express US)**: Cost-effective for bulk shipments to the United States;
+  * **Rail/Truck Freight + Express Delivery (Truck+Express EU)**: Delivered to Europe with customs clearance and taxes included;
   * Shipped in shock-absorbing honeycomb foam inserts and heavy-duty corrugated export boxes to withstand international transit.
 
 ### Get a Quote & Order Online

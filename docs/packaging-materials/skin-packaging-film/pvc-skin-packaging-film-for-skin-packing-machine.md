@@ -29,7 +29,7 @@ The High Quality Ductile PVC Skin Packaging Film is a premium, high-transparency
 | Optional Width | 450mm (18") / 510mm (20") / 610mm (24") |
 | Reference Roll Diameter | Approx. 310mm (Subject to actual factory specifications) |
 | Single Roll Length / Weight | Approx. 700 Meters / 40 KG |
-| Logistics & Delivery | By sea to port door: 30-45 days. By express to door: 10-15 days. |
+| Logistics & Delivery | By sea to port door / By express to door |
 
 ## 4. Selection & Usage Guide
 ### 1. Thickness Selection Suggestions
@@ -49,7 +49,7 @@ The High Quality Ductile PVC Skin Packaging Film is a premium, high-transparency
 ### Sales Suggestions
 1. **Machine + Consumables Bundle Recommendation:** Skin film is a high-frequency repurchase consumable. When selling skin packing machines like the SP-390, it is strongly recommended to bundle quote 1-2 rolls of PVC film and skin packaging cardboard, allowing customers to use the machine immediately upon arrival.
 2. **Material & Cardboard Matching Reminder:** Customers must be clearly informed that the PVC skin film must be used in combination with **special coated breathable skin packaging cardboard**. Ordinary printed white cardboard cannot adhere properly and will block the vacuum process.
-3. **Logistics & Lead Time Communication:** The official website defaults to two door-to-door channels: sea freight (30-45 days) and international express (10-15 days). For urgent orders, it is recommended to guide customers to choose the express shipping channel.
+3. **Logistics Communication:** The official website defaults to two door-to-door channels: sea freight and international express. For urgent orders, it is recommended to guide customers to choose the express shipping channel.
 
 ### FAQ
 **Q1: How should I choose the thickness of the PVC film?**
@@ -61,8 +61,8 @@ A2: The effective working table of the SP-390 is 540mm * 390mm, and we usually r
 **Q3: Can I use ordinary cardboard directly for skin packaging?**
 A3: No. You must use **special skin packaging cardboard** that has undergone perforation for air permeability and is coated with hot-melt skin glue on the surface. Only this allows for tight adsorption and firm adhesion during the heating and vacuuming process.
 
-**Q4: How long does it take to receive the goods after placing an order?**
-A4: We provide two door-to-door transportation methods: sea freight to door takes about **30-45 days**, and express to door takes about **10-15 days**. You can freely choose based on your delivery time requirements and budget.
+**Q4: What shipping methods are available?**
+A4: We provide two door-to-door transportation methods: sea freight to door and express to door. You can freely choose based on your requirements and budget.
 
 <script type="application/ld+json">
 {
@@ -95,10 +95,10 @@ A4: We provide two door-to-door transportation methods: sea freight to door take
     },
     {
       "@type": "Question",
-      "name": "How long does it take to receive the goods after placing an order?",
+      "name": "What shipping methods are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We provide two door-to-door transportation methods: sea freight to door takes about 30-45 days, and express to door takes about 10-15 days. You can freely choose based on your delivery time requirements and budget."
+        "text": "We provide two door-to-door transportation methods: sea freight to door and express to door. You can freely choose based on your requirements and budget."
       }
     }
   ]

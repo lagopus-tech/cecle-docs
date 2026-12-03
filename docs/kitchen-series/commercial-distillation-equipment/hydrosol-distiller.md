@@ -148,7 +148,7 @@ To maintain airtight performance, prevent thermal burns, and ensure high distill
 
 ---
 
-## V. Video Demonstration & Operational Reference
+## 4. Video Demonstration & Operational Reference
 
 To see the water circulation setup, botanical loading, heating extraction procedure, and essential oil/hydrosol separation performance, watch the video demonstration below:
 
@@ -158,16 +158,16 @@ To see the water circulation setup, botanical loading, heating extraction proced
 
 ---
 
-## VI. Commercial Terms & Ordering
+## 5. Commercial Terms & Ordering
 
 ### 6.1 International Trade & Ordering Terms
 
 * **Comprehensive 4-Tier Selection**: Available in 12L, 20L, 33L, and 50L standard capacities to support applications from home trial runs to small-scale commercial production. Units arrive complete with all necessary accessories (submersible pump, steaming rack, cooling tower, silicone tubing).
 * **Quality Assurance**: Manufactured to international food-contact safety standards. Every unit undergoes airtightness pressure testing and corrosion checks, supported by factory warranty coverage and long-term spare parts support.
 * **Global Logistics & Delivery**: Door-to-door worldwide delivery with real-time freight and tax calculations at checkout:
-  * **International Express Air to Door (By Express)**: Approx. 7–12 days delivery, ideal for urgent commercial schedules and trial batches;
-  * **US Ocean Freight + Express Delivery (Ocean+Express US)**: Approx. 20–30 days delivery to the United States, cost-effective for bulk shipments;
-  * **EU Rail/Truck Freight + Express Delivery (Truck+Express EU)**: Approx. 20–28 days to Europe with customs clearance and duties included;
+  * **International Express Air to Door (By Express)**: Ideal for urgent commercial schedules and trial batches;
+  * **US Ocean Freight + Express Delivery (Ocean+Express US)**: Cost-effective for bulk shipments to the United States;
+  * **EU Rail/Truck Freight + Express Delivery (Truck+Express EU)**: Delivered to Europe with customs clearance and duties included;
   * Shipped in shock-absorbing honeycomb foam inserts and heavy-duty corrugated export cartons to prevent transit damage.
 
 ### Get a Quote & Order Online
