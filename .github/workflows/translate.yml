@@ -2,11 +2,18 @@ name: Auto Translate
 
 on:
   # 1) 有新文档提交时触发一次（只做一小批，不会跑满 6 小时）
+  #    另外：翻译脚本/本 workflow 自身有改动时也触发 —— 这样"改完翻译流程一 push 就跑起来"，
+  #    不必去页面点 Run workflow（12-03 就卡在这：push 只动了 workflow 文件，
+  #    被 paths 过滤掉，一次运行都没起，页面看着像"没反应"）
   push:
     branches:
       - main
     paths:
       - 'docs/**/*.md'
+      - 'translate.py'
+      - 'count_missing.py'
+      - '.github/workflows/translate.yml'
+      - '.github/workflows/translate-chain.yml'
 
   # 2) 定时续跑：自动捡起剩下的队列，慢慢补齐历史欠账
   #    GitHub 的 cron 用 UTC。北京 = UTC+8，整点对齐，不用换算分钟。
