@@ -13,6 +13,13 @@ name: Auto Translate Chain
 #   检查队列还剩多少 —— 还有活就通过 REST API 再派发一次 translate.yml。
 #   workflow_run 事件不受 "GITHUB_TOKEN 推送不触发 workflow" 的限制，所以链能接上。
 #
+# ⚠️ 2026-12-03 实测补充（重要）：
+#   链路只能接"一跳"。由机器人（GITHUB_TOKEN）派发出来的那次运行，跑完后**不会再触发
+#   workflow_run** —— GitHub 的反递归限制。实测：Chain #1 在 04:41:17 派出 #129，
+#   #129 于 05:22 成功并提交了 80f5dab，之后再没有任何 Chain 运行。
+#   所以本文件现在的定位是"人类 push 之后多送一批"，不是无限接力。
+#   真正的吞吐靠 translate.yml 的长时间预算 + 并发（单批 5 小时 × 4 并发）。
+#
 # 两道刹车（防止无限空转、防止反复失败烧 API）：
 #   1. 队列剩余 = 0 → 不再派发（活干完了就停）
 #   2. 上一批没有产生新提交（advanced = 0）→ 不再派发

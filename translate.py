@@ -3,6 +3,8 @@ import re
 import sys
 import time
 import subprocess
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 
 # ================== 🌟 业务员核心配置区域 ==================
@@ -81,6 +83,9 @@ REQUEST_TIMEOUT = int(os.environ.get("REQUEST_TIMEOUT", "300") or 300)
 RETRY_TIMES = int(os.environ.get("RETRY_TIMES", "3") or 3)
 # 单次请求的最大字符数：超过就按段落切开分块翻译，避免长文被输出上限截断
 CHUNK_CHARS = int(os.environ.get("CHUNK_CHARS", "16000") or 16000)
+# 并发线程数：同一篇文档的多种语言并行翻（1 = 原来的顺序翻）。
+# 2026-12-03 加：单条平均 28 秒，13 语顺序翻要 6 分钟/篇；4 并发后约 1.5 分钟/篇。
+WORKERS = max(1, int(os.environ.get("WORKERS", "4") or 4))
 # =====================================================================
 
 
@@ -320,7 +325,8 @@ def main():
     total_missing = sum(len(l) for _, l in pending)
     print(f"📋 待翻译英文源 {len(pending)} 篇 / 待生成译文 {total_missing} 条")
     print(f"⏱  单次预算 {MAX_RUNTIME_MIN:g} 分钟"
-          + (f" / 最多 {MAX_FILES_PER_RUN} 篇" if MAX_FILES_PER_RUN else ""))
+          + (f" / 最多 {MAX_FILES_PER_RUN} 篇" if MAX_FILES_PER_RUN else "")
+          + f" / {WORKERS} 并发")
 
     if dry_run:
         print("\n--- 本次会按顺序处理（前 20 篇）---")
@@ -367,37 +373,45 @@ def main():
             continue
 
         files_done += 1
-        print(f"\n🚀 [{files_done}] {src.replace(os.sep, '/')}  （缺 {len(langs)} 语, {size}B）")
+        print(f"\n🚀 [{files_done}] {src.replace(os.sep, '/')}  （缺 {len(langs)} 语, {size}B）", flush=True)
 
-        for lang_code in langs:
+        def work(lang_code, _src=src, _content=content):
+            """翻一篇文档的一个语种。返回 (lang_code, 耗时, 错误信息或 None)。"""
             if time.time() - start > budget:
-                stop_reason = f"已达单次时间预算 {MAX_RUNTIME_MIN:g} 分钟"
-                break
-
+                return (lang_code, 0, "__BUDGET__")
             lang_name = LANGUAGES[lang_code]
-            target = f"{src[:-3]}.{lang_code}.md"
-            print(f"  -> {lang_name} ...", end="", flush=True)
-
+            target = f"{_src[:-3]}.{lang_code}.md"
             t0 = time.time()
-            translated, err = translate_document(content, lang_name)
+            translated, err = translate_document(_content, lang_name)
             cost = time.time() - t0
-
             if not translated:
-                print(f" 失败 ({cost:.0f}s) - {err}")
-                failed.append((src, lang_name + " " + err))
-                continue
-
-            ratio = len(translated) / max(len(content), 1)
+                return (lang_code, cost, f"失败 ({cost:.0f}s) - {err}")
+            ratio = len(translated) / max(len(_content), 1)
             if ratio < 0.30:
-                print(f" 疑似残缺 ({ratio:.0%})，跳过不写入")
-                failed.append((src, f"{lang_name} 输出过短 {ratio:.0%}"))
-                continue
-
+                return (lang_code, cost, f"疑似残缺 ({ratio:.0%})，跳过不写入")
             final_content = localize_shopify_links(translated, lang_code)
             with open(target, "w", encoding="utf-8") as f_out:
                 f_out.write(final_content)
-            done += 1
-            print(f" ok ({cost:.0f}s, {ratio:.0%})")
+            return (lang_code, cost, None)
+
+        if WORKERS <= 1 or len(langs) == 1:
+            results = [work(lc) for lc in langs]
+        else:
+            results = []
+            with ThreadPoolExecutor(max_workers=min(WORKERS, len(langs))) as ex:
+                futs = [ex.submit(work, lc) for lc in langs]
+                for fut in as_completed(futs):
+                    results.append(fut.result())
+
+        for lang_code, cost, err in results:
+            if err == "__BUDGET__":
+                stop_reason = f"已达单次时间预算 {MAX_RUNTIME_MIN:g} 分钟"
+            elif err is None:
+                done += 1
+                print(f"  -> {LANGUAGES[lang_code]} ok ({cost:.0f}s)", flush=True)
+            else:
+                print(f"  -> {LANGUAGES[lang_code]} {err}", flush=True)
+                failed.append((src, LANGUAGES[lang_code] + " " + err))
 
         if stop_reason:
             break

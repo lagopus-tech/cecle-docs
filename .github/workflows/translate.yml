@@ -37,13 +37,17 @@ jobs:
     # 否则定时任务会被整批跳过 —— 这就是之前 schedule 一直空跑的原因之一。
     if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    # 单次任务硬上限。脚本内部预算 40 分钟，留 15 分钟给提交
-    timeout-minutes: 55
+    # 单次任务硬上限。GitHub 的硬墙是 6 小时（360 分钟），这里留足余量
+    timeout-minutes: 340
     env:
-      # 单次运行时间预算（分钟）：到点干净退出并提交，避免被 6 小时强制取消
-      MAX_RUNTIME_MIN: '40'
-      # 单次最多处理几篇英文源（每篇 13 种语言）；0 = 只按时间预算
-      MAX_FILES: '8'
+      # 单次运行时间预算（分钟）：到点干净退出并提交。
+      # 12-03 起从 40 分钟拉到 300 分钟 —— 接力链走不通（见 translate-chain.yml 注释），
+      # 那就让一批尽量干完：5 小时 × 4 并发 ≈ 1000 条，两批就能清掉 2119 条欠账。
+      MAX_RUNTIME_MIN: '300'
+      # 单次最多处理几篇英文源；0 = 不限，只按时间预算卡
+      MAX_FILES: '0'
+      # 同一篇文档的 13 种语言并行翻（原来是顺序翻，一篇 6 分钟）
+      WORKERS: '4'
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
