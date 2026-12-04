@@ -213,24 +213,56 @@ def strip_wrapping_fence(text, source):
     return text
 
 
+# 被输出上限截断时，最多二分几层（16000→8000→4000→2000 字符）
+SPLIT_DEPTH = int(os.environ.get("SPLIT_DEPTH", "3") or 3)
+# 再往下切就没意义的下限（字符）
+MIN_CHUNK_CHARS = int(os.environ.get("MIN_CHUNK_CHARS", "1200") or 1200)
+
+
+def _translate_block(text, target_lang, part_info=None, depth=0):
+    """翻一块文本；若因输出 token 上限被截断，就把这块二分后逐块重翻。
+
+    2026-12-04 加：泰语这类「输出比源文长很多」的语言，16000 字符的块翻出来会超过
+    8192 token 上限（finish_reason=length），老逻辑是直接放弃 —— 结果 17 篇的泰语
+    永远翻不出来。改成二分重试后能正常补上。
+    """
+    out, finish = translate_text_via_llm(text, target_lang, part_info=part_info)
+    if not out:
+        return None, "调用失败"
+    if finish != "length":
+        return out, None
+
+    if depth >= SPLIT_DEPTH or len(text) <= MIN_CHUNK_CHARS:
+        return None, "输出被截断"
+
+    sub = split_chunks(text, max(len(text) // 2, MIN_CHUNK_CHARS))
+    if len(sub) < 2:
+        return None, "输出被截断"
+
+    print(f"    [SPLIT {depth + 1}] 被截断，切成 {len(sub)} 小块重翻 ({len(text)} 字符)", flush=True)
+    pieces = []
+    for i, c in enumerate(sub, 1):
+        t, err = _translate_block(c, target_lang, (i, len(sub)), depth + 1)
+        if t is None:
+            return None, f"第 {i}/{len(sub)} 小块{err}"
+        pieces.append(strip_wrapping_fence(t, c))
+    return '\n'.join(pieces), None
+
+
 def translate_document(content, target_lang):
     """长文自动分块；返回 (译文, 失败原因)"""
     chunks = split_chunks(content)
     if len(chunks) == 1:
-        out, finish = translate_text_via_llm(content, target_lang)
-        if not out:
-            return None, "调用失败"
-        if finish == "length":
-            return None, "输出被截断"
+        out, err = _translate_block(content, target_lang)
+        if out is None:
+            return None, err
         return strip_wrapping_fence(out, content), None
 
     parts = []
     for idx, chunk in enumerate(chunks, 1):
-        out, finish = translate_text_via_llm(chunk, target_lang, part_info=(idx, len(chunks)))
-        if not out:
-            return None, f"第 {idx}/{len(chunks)} 块调用失败"
-        if finish == "length":
-            return None, f"第 {idx}/{len(chunks)} 块输出被截断"
+        out, err = _translate_block(chunk, target_lang, (idx, len(chunks)))
+        if out is None:
+            return None, f"第 {idx}/{len(chunks)} 块{err}"
         parts.append(strip_wrapping_fence(out, chunk))
     return '\n'.join(parts), None
 
