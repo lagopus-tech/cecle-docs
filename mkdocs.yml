@@ -161,6 +161,7 @@ nav:
           - AL-D220 Double-Sided Labeling: packing-machine/labeling-machine/al-d220-automaitc-twoside.md
           - ABL-220 Flat Paging System: packing-machine/labeling-machine/abl-220-auto-flat-paging-sys.md
           - DFL-7050 Desktop Semi-Auto Flat Surface: packing-machine/labeling-machine/dfl-7050-manual-flat-labeling-machine.md
+          - DCL-50 Manual Corner-Fold Labeling: packing-machine/labeling-machine/dcl-50-manual-flat-labeling-machine.md
       - Tube Filling & Sealing Machine:
           - Overview: packing-machine/tube-sealing-machine/tube-sealing-machine-index.md
           - FW-006 Semi-Auto Tube Filler & Sealer: packing-machine/tube-sealing-machine/fw-006-semi-auto-tube-filling-sealing.md
@@ -611,6 +612,9 @@ nav:
           - GDW Series Circulating Heating & Cooling Equipment: pharmaceutical-equipment/laboratory-instrument/gdw-serise-circulating-heating-and-cooling-equipment.md
           - RE Series Rotary Evaporator: pharmaceutical-equipment/laboratory-instrument/re-serise-rotary-evaporator.md
           - WBS Series Water/Oil Bath: pharmaceutical-equipment/laboratory-instrument/wbs-serise-water-oil-bath.md
+          - BLD-12 Series Small Vacuum Freeze Dryer: pharmaceutical-equipment/laboratory-instrument/bld-lab-vacuum-freeze-dryer.md
+          - HFD Series Small Food-Grade Freeze Dryer: pharmaceutical-equipment/laboratory-instrument/hfd-grade-freeze-dryer.md
+          - YT Series Halogen Moisture Analyzer: pharmaceutical-equipment/laboratory-instrument/yt-halogen-moisture-analyzer.md
       - Candy Making Machine:
           - GD Series Fully Automatic Candy Production Line: pharmaceutical-equipment/candy-making-machine/fully-automatic-candy-production-line.md
       - Sorting Scale:
@@ -618,6 +622,11 @@ nav:
           - Multi-Stage Weight Sorting Scale: pharmaceutical-equipment/sorting-scale/multi-stage-weight-sorting-scale.md
       - Granulator:
           - GK-25 Dry Granulator: pharmaceutical-equipment/granulator/gk-25-dry-granulator.md
+      - Auto Cards Matching Machine:
+          - PF-1040S Automatic Card Matching Machine: pharmaceutical-equipment/auto-cards-matching-machine/pf-1040s-automatic-cards-matching-machine.md
+      - Pulverizer & Grinder:
+          - SF Series Universal Pulverizer & Grain Mill: pharmaceutical-equipment/pulverize/sf-series-pulverize.md
+          - WFJ Series Ultrafine Grinder: pharmaceutical-equipment/pulverize/wfj-series-ultrafine-grinder.md
   - Packaging Materials:
       - Aluminum Foil:
           - Overview: packaging-materials/aluminum-foil/pharmaceutical-packaging-ptp-foil-film-rolls-for-blister-packing-machine-index.md
@@ -629,6 +638,15 @@ nav:
           - Overview: packaging-materials/skin-packaging-film/skin-packaging-film-for-skin-packing-machine-index.md
           - PE Skin Packaging Film: packaging-materials/skin-packaging-film/pe-skin-packaging-film-for-skin-packing-machine.md
           - PVC Skin Packaging Film: packaging-materials/skin-packaging-film/pvc-skin-packaging-film-for-skin-packing-machine.md
+      - Blister Packaging Material:
+          - Blister Backing Card (Custom): packaging-materials/blister-packaging-material/blister-backing-card-for-blister-sealing-machine.md
+          - Plastic Blister Shell (Custom): packaging-materials/blister-packaging-material/plastic-blister-shell-for-blister-sealing-machine.md
+          - PVC Blister for Tablets & Capsules: packaging-materials/blister-packaging-material/pvc-blister-for-blister-packing-machine.md
+      - BOPP Film:
+          - BOPP Clear Film Roll: packaging-materials/bopp-film/bopp-film.md
+          - Pre-Cut BOPP Overwrap Sheets: packaging-materials/bopp-film/bopp-sheet.md
+      - Tear Tape:
+          - Tear Tape for Overwrapping: packaging-materials/tear-tape/tear-tape.md
   - Material Handling Equipment:
       - Stacker Series:
           - Overview: material-handling/stacker/stacker-index.md
