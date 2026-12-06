@@ -90,7 +90,7 @@
 | Max Width of Roll Film | 40 cm |
 | Cutting Device | Hot Wire |
 | Speed | 15 ~ 20 times/min |
-| Automatic Grade | Automatic |
+| Automatic Grade | Semi-automatic |
 | Rated Power | 1.5 kW |
 | Rated Voltage | 220 V 50~60 Hz |
 | Weight | 35 kg |

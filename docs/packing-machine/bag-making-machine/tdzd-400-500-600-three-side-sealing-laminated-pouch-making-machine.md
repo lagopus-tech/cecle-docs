@@ -1,7 +1,5 @@
 # TDZD-400 / TDZD-500 / TDZD-600 Automatic Central & Three-Side Sealing Laminated Pouch Making Machine
 ![](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/CWZD-400A___1000x1000_7af89d02-a07a-43ec-99a8-71f8d3978871.png?v=1788921115)
-
-> **Core Abstract:** 
 > The TDZD-400 / TDZD-500 / TDZD-600 series are high-performance automatic central and three-side sealing laminated pouch making machines designed for processing PET/PE, PA/PE, aluminum foil, and paper-plastic laminates. Tailored for food processing plants, flexible packaging converters, and vacuum pouch manufacturers, these machines utilize multi-servo drives, EPC web guiding, double photoelectric tracking, and auto-tension control. Delivering speeds up to 170 pieces per minute with 6x skip-feeding capabilities for oversized pouches, they provide a CE-compliant, reliable, and versatile solution for producing vacuum pouches, gusseted bags, and laminated packaging.
 
 ## I. Product Overview

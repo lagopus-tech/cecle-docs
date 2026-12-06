@@ -1,7 +1,5 @@
 # OPP-600 / OPP-700 / OPP-800 / OPP-1000 Multifunctional Computer-Controlled Heat-Cutting Side Sealing Bag Making Machine
 ![](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/PE____1000x1000_39037a50-045c-4cde-b38d-e5382eb940db.png?v=1788946166)
-
-> **Core Abstract:** 
 > The OPP-600 / OPP-700 / OPP-800 / OPP-1000 series are advanced computer-controlled heat-cutting side sealing bag making machines designed for processing OPP, BOPP, PE, and PP films. Ideal for plastic packaging plants, garment accessory factories, and daily-use goods suppliers, these machines deliver precise photoelectric tracking, synchronized thermal sealing and cutting, and stable production speeds ranging from 40 to 140 pieces per minute. Featuring automated PLC touch-screen control and modular custom options, they offer an efficient and reliable solution for manufacturing garment bags, towel bags, stationery packaging, and small food bags.
 
 ## I. Product Overview

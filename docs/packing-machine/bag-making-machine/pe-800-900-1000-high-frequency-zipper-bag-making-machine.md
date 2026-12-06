@@ -1,7 +1,5 @@
 # PE800 / PE900 / PE1000 Automatic High-Frequency Zipper Bag Making Machine
 ![](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/1000x1000.png?v=1789022734)
-
-> **Core Abstract:** 
 > The PE800 / PE900 / PE1000 series are fully automatic high-frequency zipper bag making machines engineered for producing high-quality PE and PVC self-sealing zipper bags. Perfect for packaging manufacturers, garment accessory suppliers, and daily goods processors, these machines feature advanced PLC touch-screen controls, servo-driven feeding, and automated zipper feeding and thermal welding. Delivering stable output speeds of 30 to 110 pieces per minute with exceptional seal integrity and precise photoelectric tracking, they provide an efficient, customizable solution for garment storage, daily-use packaging, and retail bags.
 
 ## I. Product Overview

@@ -1,7 +1,5 @@
 # TD-ZB700 PE Plastic Zipper / Ziplock Bag Making Machine
 ![](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/TD-ZB700___1000x1000_db83596f-e1e6-4789-ade6-82f7e8f365d9.png?v=1788924294)
-
-> **Core Abstract:** 
 > The TD-ZB700 PE Plastic Zipper Bag Making Machine is a robust, integrated automatic solution engineered specifically for manufacturing high-quality PE ziplock and zipper bags. Suited for packaging plants, garment accessory manufacturers, and hygiene product suppliers, this machine features an intuitive touch-screen PLC control system and handles PE film thicknesses from 0.03 to 0.20mm. With a production speed of up to 100 bags per minute, sturdy heat-sealing capabilities, and optional ventilation or hanging hole punches, the TD-ZB700 delivers reliable, high-volume performance for garment storage, towel packaging, and small-item protection.
 
 ## I. Product Overview

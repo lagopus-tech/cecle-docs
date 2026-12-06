@@ -26,7 +26,7 @@
 | Weight | 35kg |
 | Voltage | 220V 50~60Hz |
 | Power | 1.5kw |
-| Automatic grade | Automatic |
+| Automatic grade | Semi-automatic |
 | Machine dimension | 64 * 56 * 29cm |
 
 ## IV. Sales Advice & FAQ
