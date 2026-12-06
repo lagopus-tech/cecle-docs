@@ -1,4 +1,4 @@
-# Tear tape
+# Tear Tape for Overwrapping Machines – 2.5mm Easy-Open Tear Strip for BOPP Film
 
 ![Tear tape](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/4_1__meitu_1_286411bf-b9e3-4a34-a155-e43b0bed8823.jpg?v=1795596871)
 
@@ -91,7 +91,7 @@ A: Yes. Tear tape can be customized (width, colors, etc.) to customer requiremen
 **Q6: How is tear tape used with a packing machine?**
 A: It is fed together with BOPP film through the tear tape mechanism and heat-sealed along with the film, creating an easy-open tear line on the package.
 
-```json
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -128,7 +128,7 @@ A: It is fed together with BOPP film through the tear tape mechanism and heat-se
     }
   ]
 }
-```
+</script>
 
 ---
 

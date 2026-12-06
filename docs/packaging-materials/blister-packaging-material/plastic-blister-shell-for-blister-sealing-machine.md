@@ -40,7 +40,6 @@ To ensure the blister dimensions perfectly fit your product, please provide the 
 | **Forming Process** | High-temperature thermoforming |
 | **Edge Treatment** | Smooth edge cutting, heat-sealable edge or rounded corners available |
 | **Minimum Order Quantity (MOQ)** | 5,000 Pcs (Depending on the complexity of customization) |
-| **Lead Time** | 7-15 working days |
 
 ## V. FAQ
 **Q1: How do you ensure the blister matches the product perfectly?**

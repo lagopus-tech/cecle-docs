@@ -6,7 +6,7 @@ This heat-sealable BOPP (biaxially oriented polypropylene) clear film roll is en
 
 ---
 
-### 1. Key Advantages & Highlights
+## 1. Key Advantages & Highlights
 
 - **Application-Matched Thicknesses:** Available across a 20–40 micron (μm) range covering cigarette packs, standard retail boxes, and premium gift boxes requiring "spot-ironed / point-sealed folding" (localized point heat-sealing for sharper, tighter corner folds).
 - **2400m Extra-Long Standard Roll:** Each roll provides 2400 meters of film, reducing roll-change downtime during continuous production and improving packaging line efficiency.
@@ -15,7 +15,7 @@ This heat-sealable BOPP (biaxially oriented polypropylene) clear film roll is en
 
 ---
 
-### 2. Technical Specifications
+## 2. Technical Specifications
 
 | Specification | Details |
 | :--- | :--- |
@@ -32,9 +32,9 @@ This heat-sealable BOPP (biaxially oriented polypropylene) clear film roll is en
 
 ---
 
-### 3. Selection Guide: Thickness & Machine Compatibility
+## 3. Selection Guide: Thickness & Machine Compatibility
 
-#### 1. Recommended Thickness by End Product
+### 1. Recommended Thickness by End Product
 
 | Application Scenario | Recommended Thickness | Selection Notes |
 | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ This heat-sealable BOPP (biaxially oriented polypropylene) clear film roll is en
 | **Standard Retail Boxes** | 22 microns (μm) | Suitable for cosmetics, pharmaceuticals, tea, food, stationery, and general cartons |
 | **Perfume Boxes / Premium Gift Boxes** | 30 microns (μm) | Ideal for boxes requiring crisp "spot-ironed" corner folds, offering higher stiffness and sharper creases |
 
-#### 2. Compatible Overwrapping Models & Max Film Width Limits
+### 2. Compatible Overwrapping Models & Max Film Width Limits
 
 | Overwrapping Machine Model | Max Film Width Limit |
 | :--- | :--- |
@@ -51,29 +51,29 @@ This heat-sealable BOPP (biaxially oriented polypropylene) clear film roll is en
 
 ---
 
-### 4. Film Width Calculation Formulas
+## 4. Film Width Calculation Formulas
 
 Before ordering a custom film width, estimate the required width using one of the four scenarios below based on box shape and height:
 
-#### 1. Rectangular Boxes (Height Greater Than 5 cm)
+### 1. Rectangular Boxes (Height Greater Than 5 cm)
 > **Formula: Longest Side + Shortest Side + 20mm (overlap allowance)**
 
 - **Example:** Box measures 100mm (L) × 80mm (W) × 60mm (H)
 - **Calculation:** `100 + 60 + 20 = 180mm`, recommended film width is **180mm**.
 
-#### 2. Rectangular Boxes (Height Less Than 5 cm)
+### 2. Rectangular Boxes (Height Less Than 5 cm)
 > **Formula: Product Height × 1.4 + Longest Side**
 
 - **Example:** Box measures 90mm (L) × 55mm (W) × 25mm (H)
 - **Calculation:** `25 × 1.4 + 90 = 125mm`, recommended film width is **125mm**.
 
-#### 3. Square Boxes (Square Cross-Section)
+### 3. Square Boxes (Square Cross-Section)
 > **Formula: Longest Side + Height + 5mm (overlap allowance)**
 
 - **Example:** Box measures 100mm (L) × 50mm (W) × 50mm (H)
 - **Calculation:** `100 + 50 + 5 = 155mm`, recommended film width is **155mm**.
 
-#### 4. Special Cases (Irregular / Trapezoidal Boxes)
+### 4. Special Cases (Irregular / Trapezoidal Boxes)
 - The box may appear rectangular or square, but its shape is not standard and there are openings in some areas. The dimensions on both sides are inconsistent, such as 68mm on one side and 71mm on the other side. Please refer to the sample image for the style. When calculating the membrane width, the distance between the openings of two boxes is taken as the height, so the height of the box should be 68mm. Please refer to the following figure for details
 ![Irregular Trapezoidal Box Dimension Reference](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_n66o2yn66o2yn66o.jpg?v=1796453463)
 
@@ -81,14 +81,14 @@ Before ordering a custom film width, estimate the required width using one of th
 
 ---
 
-### 5. Setup & Film Loading Demo Videos
+## 5. Setup & Film Loading Demo Videos
 
 - **Installation & Operation Demo:** [Watch Video](https://youtu.be/SzyYXEXiU7g)
 - **Film Loading Steps Demo:** [Watch Video](https://youtu.be/5-964vEEITs)
 <iframe width="560" height="315" src="https://www.youtube.com/embed/5-964vEEITs?si=TOceEc8h2xtW_vVz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ---
 
-### 6. Frequently Asked Questions (FAQ)
+## 6. Frequently Asked Questions (FAQ)
 
 **Q1: Can this BOPP film be heat-sealed directly on a 3D overwrapping machine?**
 A: Yes. This is a dedicated heat-sealable BOPP film coated with a heat-seal layer—unlike standard plain BOPP printing film—so it works directly with automatic and semi-automatic 3D overwrapping machines.
@@ -142,6 +142,6 @@ A: Yes. Standard in-stock widths start at 1 roll. For custom-slit non-standard w
   ]
 }
 </script>
-### Request a Quote & Purchase
+## Request a Quote & Purchase
 
 [🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/rolls-bopp-cellophanes-for-perfume-box-wrapping-machine?_pos=2&_sid=9bdee4269&_ss=r)

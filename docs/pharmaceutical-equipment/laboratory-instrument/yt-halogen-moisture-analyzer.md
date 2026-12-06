@@ -1,4 +1,4 @@
-# YT Series Halogen Moisture Analyzer (Grain, Corn & Nut Laboratory Moisture Meter) Selection Guide & Product Overview
+# YT Series Halogen Moisture Analyzer for Grain, Corn & Nut Moisture Testing
 
 ![](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/jimeng-2026-12-04-4061-_1000__1000_....png?v=1796369979)
 

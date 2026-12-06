@@ -1,4 +1,4 @@
-# BLD-12 Series Small Vacuum Freeze Dryer (Fruit, Vegetable & Herb Lab Lyophilizer / Low-Temperature Vacuum Dehydration Tester) Selection Guide & Product Overview
+# BLD-12 Series Small Vacuum Freeze Dryer for Fruit, Vegetable & Herb Lab Lyophilization
 
 ![](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/jimeng-2026-12-04-6658-_1000__1000_....png?v=1796369979)
 
