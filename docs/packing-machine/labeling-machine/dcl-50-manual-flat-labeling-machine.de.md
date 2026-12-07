@@ -1,6 +1,6 @@
 # DCL-50 Manuelle Eckenfalt-Etikettiermaschine
 
-[![Produktbild](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Produktbild](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Dieses Produkt ist eine manuelle/semi-automatische Eckenfalt-Etikettiermaschine (Modell DCL-50), speziell für kleine Fabriken, Start-up-Marken und Mehrschicht-, Kleinserien-Fertigungslinien konzipiert. Sie wird häufig zur Anbringung von Sicherheits- und Eckenfalt-Etiketten auf Kosmetikverpackungen, Elektronikkartons und verschiedenen versiegelten Boxen eingesetzt. Die Maschine verfügt über einen lackierten Stahlblechkörper, unterstützt Etiketten mit einem Durchmesser von φ25mm–φ30mm, eine Etikettiergeschwindigkeit von 15–30 Stück/min und eine Genauigkeit von ±0,5 mm. Mit einem Nettogewicht von 12 kg und einer anpassbaren Stromversorgung von 110 V oder 220 V 50/60 Hz (200 W) bietet sie einen kompakten Platzbedarf und eine intuitive Bedienung, um KMU bei der Verbesserung der Verpackungssicherheit und -präsentation zu unterstützen.
 
@@ -112,4 +112,4 @@
 
 ### Angebot anfordern & kaufen
 
-[🛒 Klicken Sie hier, um Preise zu sehen und im offiziellen Shop zu kaufen](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Klicken Sie hier, um Preise zu sehen und im offiziellen Shop zu kaufen](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

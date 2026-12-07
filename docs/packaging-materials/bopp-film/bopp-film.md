@@ -144,4 +144,4 @@ A: Yes. Standard in-stock widths start at 1 roll. For custom-slit non-standard w
 </script>
 ## Request a Quote & Purchase
 
-[🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/rolls-bopp-cellophanes-for-perfume-box-wrapping-machine?_pos=2&_sid=9bdee4269&_ss=r)
+[🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/rolls-bopp-cellophanes-for-perfume-box-wrapping-machine)

@@ -1,6 +1,6 @@
 # Máquina de Rotulagem de Dobramento de Canto DCL-50
 
-[![Imagem do Produto](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Imagem do Produto](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Este produto é uma máquina manual/semi-automática de rotulagem de dobramento de canto (Modelo DCL-50), projetada especificamente para pequenas fábricas, marcas emergentes e linhas de produção de múltiplos lotes com volumes pequenos. É amplamente utilizada para aplicar rótulos antifalsificação e de dobramento de canto em caixas de cosméticos, embalagens eletrônicas e diversos tipos de fechamentos em caixa. Fabricada com estrutura em chapa pintada, suporta rótulos com diâmetro de φ25mm–φ30mm, velocidade de rotulagem de 15–30 peças/min e precisão de ±0.5mm, com peso líquido de 12kg e alimentação elétrica personalizável de 110V ou 220V 50/60Hz (200W), oferecendo footprint compacto e operação intuitiva para ajudar PMEs a melhorar a segurança e a apresentação da embalagem.
 
@@ -112,4 +112,4 @@
 
 ### Solicite um Orçamento e Compre
 
-[🛒 Clique aqui para ver preços e comprar em nossa loja oficial](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Clique aqui para ver preços e comprar em nossa loja oficial](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

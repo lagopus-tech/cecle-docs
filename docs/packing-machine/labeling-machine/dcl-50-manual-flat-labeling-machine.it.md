@@ -1,6 +1,6 @@
 # Macchina per etichettatura a piega angolare manuale DCL-50
 
-[![Immagine del prodotto](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Immagine del prodotto](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Questo prodotto è una macchina per etichettatura a piega angolare manuale/semi-automatica (Modello DCL-50), progettata specificamente per piccole fabbriche, marchi emergenti e linee di produzione multi-batch con piccoli lotti. È ampiamente utilizzata per applicare etichette antirifascio e a piega angolare su scatole per cosmetici, imballaggi elettronici e vari contenitori chiusi. Realizzata con struttura in lamiera verniciata, supporta etichette con diametro φ25mm–φ30mm, velocità di etichettatura da 15 a 30 pezzi/minuto e precisione ±0,5 mm, con peso netto di 12 kg e alimentazione elettrica personalizzabile a 110 V o 220 V 50/60 Hz (200 W), offrendo un footprint compatto e un’operatività intuitiva per aiutare le PMI a migliorare sicurezza e presentazione dell’imballaggio.
 
@@ -112,4 +112,4 @@
 
 ### Richiedi un preventivo e acquista
 
-[🛒 Clicca qui per visualizzare prezzi e acquistare nel nostro negozio ufficiale](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Clicca qui per visualizzare prezzi e acquistare nel nostro negozio ufficiale](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

@@ -1,6 +1,6 @@
 # DCL-50 Ręczny Maszynka do Naklejania Naklejek Złożonych w Rogach
 
-[![Obraz produktu](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Obraz produktu](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Ten produkt to ręczna/półautomatyczna maszyna do naklejania naklejek złożonych w rogach (model DCL-50), specjalnie zaprojektowana dla małych fabryk, nowych marek i linii produkcyjnych o małych partiacjach. Szeroko stosowana do naklejania naklejek zabezpieczających przed otwarciem oraz naklejek złożonych w rogach na opakowaniach kosmetyków, opakowaniach elektroniki oraz różnych zamknięciach pudełkowych. Wykonana z powlekanej stalowej blachy, obsługuje naklejki o średnicy φ25mm–φ30mm, prędkość naklejania 15–30 szt./min, dokładność ±0,5 mm, masę netto 12 kg i dostosowaną do lokalnych warunków sieciowych moc 110 V lub 220 V 50/60 Hz (200 W). Charakteryzuje się małym wymiarem i prostym użytkowaniem, wspierając SME w poprawie bezpieczeństwa i wygląd opakowań.
 
@@ -112,4 +112,4 @@
 
 ### Poproś o Ofertę i Zakup
 
-[🛒 Kliknij tutaj, aby zobaczyć ceny i dokonać zakupu w naszym oficjalnym sklepie](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Kliknij tutaj, aby zobaczyć ceny i dokonać zakupu w naszym oficjalnym sklepie](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

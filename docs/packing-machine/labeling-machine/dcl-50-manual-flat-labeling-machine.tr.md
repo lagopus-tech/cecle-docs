@@ -1,6 +1,6 @@
 # DCL-50 Manuel Köşe Katlama Etiketleme Makinesi
 
-[![Ürün Görseli](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Ürün Görseli](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Bu ürün, küçük fabrikalar, yeni kurulan markalar ve çoklu parti, küçük üretim hatları için özel olarak tasarlanmış manuel/yarı otomatik köşe katlama etiketleme makinesidir (Model DCL-50). Kozmetik kutuları, elektronik ambalaj kutuları ve çeşitli kutu kapaklarında kırılmaya dair kanıt veren ve köşe katlama etiketleri uygulamak için yaygın olarak kullanılır. Boyalı sac gövde ile inşa edilmiş olup, φ25mm–φ30mm çapında etiketler destekler, 15–30 adet/dakika etiketleme hızına sahiptir, ±0.5mm hassasiyet sunar. Net ağırlığı 12kg, özelleştirilebilir 110V veya 220V 50/60Hz (200W) güç kaynağı ile birlikte gelir. Sıkışık yer kaplaması ve kullanıcı dostu işlemiyle SMB’lerin ambalaj güvenliğini ve sunum kalitesini artırmalarına yardımcı olur.
 
@@ -112,4 +112,4 @@
 
 ### Fiyat Teklifi Talep Et ve Al
 
-[🛒 Resmi mağazamızda fiyat ve satın alma için tıklayın](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Resmi mağazamızda fiyat ve satın alma için tıklayın](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

@@ -1,6 +1,6 @@
 # DCL-50 Manual Corner Fold Labeling Machine
 
-[![Product Image](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Product Image](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > This product is a manual/semi-automatic corner fold labeling machine (Model DCL-50) designed specifically for small factories, startup brands, and multi-batch, small-lot production lines. It is widely used for applying tamper-evident and corner fold labels on cosmetics boxes, electronics packaging boxes, and various boxed closures. Built with a painted sheet metal body, it supports labels with a diameter of φ25mm–φ30mm, a labeling speed of 15–30 pcs/min, and ±0.5mm accuracy, with a 12kg net weight and customizable 110V or 220V 50/60Hz (200W) power supply, offering a compact footprint and intuitive operation to help SMEs improve packaging security and presentation.
 
@@ -112,4 +112,4 @@
 
 ### Request a Quote & Purchase
 
-[🛒 Click here to view pricing and purchase on our official store](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

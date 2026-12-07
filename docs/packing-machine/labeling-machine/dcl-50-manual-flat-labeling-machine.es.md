@@ -1,6 +1,6 @@
 # Máquina de Etiquetado Manual de Doblado de Esquinas DCL-50
 
-[![Imagen del Producto](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Imagen del Producto](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Este producto es una máquina manual/semi-automática de doblado de esquinas (modelo DCL-50), diseñada específicamente para pequeñas fábricas, marcas emergentes y líneas de producción multi-lote con bajos volúmenes. Se utiliza ampliamente para aplicar etiquetas antimanipulación y de doblado de esquinas en cajas de cosméticos, cajas de empaque electrónico y diversos cierres en caja. Fabricada con un cuerpo de chapa pintada, soporta etiquetas con diámetro φ25 mm – φ30 mm, velocidad de etiquetado de 15–30 piezas/min y precisión ±0.5 mm, con peso neto de 12 kg y alimentación eléctrica personalizable de 110 V o 220 V 50/60 Hz (200 W), ofreciendo una huella compacta y operación intuitiva para ayudar a las PYMES a mejorar la seguridad y presentación del empaque.
 
@@ -112,4 +112,4 @@
 
 ### Solicitar Cotización y Comprar
 
-[🛒 Haga clic aquí para ver precios y comprar en nuestra tienda oficial](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Haga clic aquí para ver precios y comprar en nuestra tienda oficial](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

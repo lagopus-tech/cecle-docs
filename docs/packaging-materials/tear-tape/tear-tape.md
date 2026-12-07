@@ -153,4 +153,4 @@ A: It is fed together with BOPP film through the tear tape mechanism and heat-se
 
 ### Request a Quote & Purchase
 
-[🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/tear-tape-for-box-perfume-box-wrapping-machine-cellophane-wrapping-machine-with-tear-tape?_pos=1&_sid=745bcc630&_ss=r)
+[🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/tear-tape-for-box-perfume-box-wrapping-machine-cellophane-wrapping-machine-with-tear-tape)

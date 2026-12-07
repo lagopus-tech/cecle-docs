@@ -1,6 +1,6 @@
 # DCL-50 手动角折贴标机
 
-[![产品图片](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![产品图片](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > 本产品为手动/半自动角折贴标机（型号DCL-50），专为小型工厂、初创品牌及多批次小批量生产线设计。广泛应用于化妆品盒、电子包装盒及各类盒盖封口处的防拆和角折标签贴附。采用喷漆钣金机身，支持直径φ25mm–φ30mm标签，贴标速度15–30 pcs/min，定位精度±0.5mm，净重12kg，可定制110V或220V 50/60Hz（200W）电源，具有紧凑占地面积与直观操作界面，助力中小企业提升包装安全性和外观品质。
 
@@ -112,4 +112,4 @@
 
 ### 获取报价与购买
 
-[🛒 点此前往官方店铺查看价格并下单](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 点此前往官方店铺查看价格并下单](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

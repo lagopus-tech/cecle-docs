@@ -137,4 +137,4 @@ A: Typical heat-sealing temperatures for BOPP film range from **120℃ – 140�
 
 ## Request a Quote & Purchase
 
-[🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/cw-115-electrical-box-wrapping-machine?_pos=1&_sid=6109e01fd&_ss=r)
+[🛒 Click here to view pricing and purchase on our official store](https://cecle.net/products/cw-115-electrical-box-wrapping-machine)

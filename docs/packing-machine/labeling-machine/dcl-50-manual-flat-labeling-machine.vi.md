@@ -1,6 +1,6 @@
 # Máy dán nhãn gập góc thủ công DCL-50
 
-[![Hình ảnh sản phẩm](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Hình ảnh sản phẩm](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Sản phẩm này là máy dán nhãn gập góc thủ công/nửa tự động (mô hình DCL-50), được thiết kế riêng cho các nhà máy quy mô nhỏ, thương hiệu khởi nghiệp và các dây chuyền sản xuất đa lô, số lượng ít. Máy được sử dụng rộng rãi để dán nhãn chống tháo mở và nhãn gập góc lên hộp mỹ phẩm, hộp đóng gói điện tử và nhiều loại nắp hộp khác. Với thân máy bằng kim loại sơn tĩnh điện, máy hỗ trợ nhãn có đường kính φ25mm–φ30mm, tốc độ dán 15–30 sản phẩm/phút, độ chính xác ±0,5mm, trọng lượng tịnh 12kg, nguồn điện tùy chỉnh 110V hoặc 220V 50/60Hz (200W), mang lại diện tích mặt bàn nhỏ gọn và vận hành trực quan, giúp doanh nghiệp vừa và nhỏ nâng cao an toàn đóng gói và chất lượng trình bày.
 
@@ -112,4 +112,4 @@
 
 ### Yêu cầu báo giá & mua hàng
 
-[🛒 Nhấn vào đây để xem giá cả và mua hàng tại cửa hàng chính thức của chúng tôi](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Nhấn vào đây để xem giá cả và mua hàng tại cửa hàng chính thức của chúng tôi](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

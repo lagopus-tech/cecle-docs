@@ -1,6 +1,6 @@
 # Machine à étiquetage manuelle DCL-50 pour pli en coin
 
-[![Image du produit](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Image du produit](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Ce produit est une machine à étiquetage manuelle ou semi-automatique (modèle DCL-50) conçue spécifiquement pour les petites usines, les marques émergentes et les lignes de production multi-batch à faible volume. Elle est largement utilisée pour appliquer des étiquettes anti-manipulation et des étiquettes pliées en coin sur des boîtes de cosmétiques, des emballages électroniques et divers conteneurs fermés. Fabriquée avec un corps en tôle peinte, elle supporte des étiquettes de diamètre φ25 mm à φ30 mm, une vitesse d’étiquetage de 15 à 30 pièces/min, une précision de ±0,5 mm, un poids net de 12 kg et une alimentation électrique personnalisable à 110 V ou 220 V, 50/60 Hz (200 W), offrant une empreinte compacte et une opération intuitive afin d’aider les PME à améliorer la sécurité et l’aspect de leurs emballages.
 
@@ -112,4 +112,4 @@
 
 ### Demandez un devis et achetez
 
-[🛒 Cliquez ici pour consulter les prix et acheter sur notre boutique officielle](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Cliquez ici pour consulter les prix et acheter sur notre boutique officielle](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)

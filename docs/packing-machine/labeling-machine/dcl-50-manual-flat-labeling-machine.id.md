@@ -1,6 +1,6 @@
 # Mesin Pengecil Label Sudut Manual DCL-50
 
-[![Gambar Produk](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+![Gambar Produk](https://cdn.shopify.com/s/files/1/0010/4982/1242/files/Gemini_Generated_Image_del7l9del7l9del7.jpg?v=1795756798)
 
 > Produk ini adalah mesin pengecil label sudut manual/semi-otomatis (Model DCL-50) yang dirancang khusus untuk pabrik kecil, merek startup, dan jalur produksi multi-batch dengan jumlah kecil. Umum digunakan untuk menerapkan label anti-tamper dan label lipat sudut pada kotak kosmetik, kotak kemasan elektronik, serta berbagai tutup kotak. Dilengkapi bodi dari logam lembaran berlapis cat, mendukung label dengan diameter φ25mm–φ30mm, kecepatan pengecilan 15–30 pcs/min, akurasi ±0,5mm, bobot bersih 12kg, dan sumber daya yang dapat disesuaikan 110V atau 220V 50/60Hz (200W), menawarkan dimensi kompak dan operasi intuitif untuk membantu UMKM meningkatkan keamanan dan tampilan kemasan.
 
@@ -112,4 +112,4 @@
 
 ### Permintaan Penawaran & Pembelian
 
-[🛒 Klik di sini untuk melihat harga dan membeli di toko resmi kami](https://detail.1688.com/offer/845674346024.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=f33c1bdf6fa646dcbff20d5ce22fd7f5&sessionid=4e1b8affe4cbc1790ecd706d66ccb8b0&sourceId=V1-4c0a91376c09cc92acf9e6a95837173e-S04)
+[🛒 Klik di sini untuk melihat harga dan membeli di toko resmi kami](https://cecle.net/products/manual-corner-fold-labeling-machine-dcl-50-tamper-evident-labeler-for-cosmetics-electronics-boxes)
