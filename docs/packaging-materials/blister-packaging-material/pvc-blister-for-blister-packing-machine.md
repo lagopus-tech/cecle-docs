@@ -62,7 +62,7 @@ A3: Please refer to standard capsule sizes (00#, 0#, 1#, 4#) to ensure the cavit
 A4: This product uses medical-grade PVC that meets pharmaceutical packaging industry standards, ensuring safety and hygiene.
 
 **Q5: What are the shipping methods?**
-A5: We support two delivery methods: Express (7-10 days) and Sea+Land freight (25-45 days), allowing for flexibility based on your budget.
+A5: We support two delivery methods: Express and Sea+Land freight, allowing for flexibility based on your budget.
 
 <script type="application/ld+json">
 {
@@ -106,7 +106,7 @@ A5: We support two delivery methods: Express (7-10 days) and Sea+Land freight (2
       "name": "What are the shipping methods?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We support two delivery methods: Express (7-10 days) and Sea+Land freight (25-45 days), allowing for flexibility based on your budget."
+        "text": "We support two delivery methods: Express and Sea+Land freight, allowing for flexibility based on your budget."
       }
     }
   ]

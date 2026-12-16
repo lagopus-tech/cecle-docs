@@ -114,7 +114,7 @@ Pre-cut sheets can be supplied in two configurations:
 ## 6. Operation & Demo Videos
 
 - **CW-115 Operation Demo (Chinese):** [Watch on Xigua Video](https://www.ixigua.com/7096037831608369677?logTag=cb64e12e74657284793a)
-- **CW-115 Operation Demo (English):** [Watch on YouTube](http://youtu.be/22RZSRFt7Ys)
+- **CW-115 Operation Demo (English):** [Watch on YouTube](https://youtu.be/22RZSRFt7Ys)
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QUelPBBgOqU?si=DqurjyuARNDbiU_k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ---
 

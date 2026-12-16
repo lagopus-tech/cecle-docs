@@ -32,7 +32,7 @@
 
 ### 3. Core Value: Why Choose This Machine?
 
-* **Rapid Return on Investment (ROI)**: Low 10 KW power consumption coupled with an 1,800 pcs/h continuous capacity significantly slashes labor expenses and utility overhead.
+* **Energy-Efficient Continuous Operation**: Low 10 KW power consumption coupled with an 1,800 pcs/h continuous capacity helps reduce labor and utility overhead.
 * **Versatile Recipe Compatibility**: Supports various pastry formulas—ideal for Chinese spring rolls, Indian samosa wrappers, lumpia skins, and crepe sheets.
 * **Zero Raw Material Waste**: Precision control over thickness (0.2–2.0 mm) and filling weight prevents uneven dough distribution and messy filling leaks.
 

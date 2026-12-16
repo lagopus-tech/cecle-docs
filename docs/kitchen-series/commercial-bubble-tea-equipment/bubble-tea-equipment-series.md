@@ -82,7 +82,7 @@ Use the matrix below to compare the core roles, capacity outputs, electrical foo
   * High-demand beverage stations needing instant boiling water replenishment without long reheat lags;
   * Compact counter layouts requiring a slim 193 mm footprint with front-access drainage.
 * **Key Strengths:**
-  * 100% eliminates "yin-yang mixed water" and repeatedly boiled stale water ("thousand-boiling water");
+  * Eliminates "yin-yang mixed water" and repeatedly boiled stale water ("thousand-boiling water");
   * 2.5 kW (3.3 HP) heavy-duty stainless heating elements slash energy bills by over 30% vs. storage tanks;
   * Integrated multi-sensor diagnostics prevent dry-boiling and protect against electrical surges.
 
@@ -143,7 +143,7 @@ Use the matrix below to compare the core roles, capacity outputs, electrical foo
 * **Best For:**
   * High-turnover boba tea stores, juice bars, coffee shops, and takeout beverage kiosks;
   * Sealing standard 90mm and 95mm diameter PP plastic, PET, or paper beverage cups up to 20 cm in height;
-  * Delivery-heavy beverage businesses requiring 100% leak-proof, spill-proof transport seals.
+  * Delivery-heavy beverage businesses requiring leak-proof, spill-proof transport seals.
 * **Key Strengths:**
   * **Dual Material Options:** Available in durable, lightweight ABS composite (MS-220) or heavy-duty food-grade stainless steel (MSS-220);
   * **Intelligent Electronic Eye Sensing:** Accurately recognizes film tracking marks to guarantee centered logo patterns and consistent branding;
@@ -178,7 +178,7 @@ Choose your equipment combination based on your shop's daily volume, bar footpri
 3. **You handle viscous sugars:** You require built-in thermal protection to keep cane sugar, honey, and fructose flowing smoothly in cooler air-conditioned environments.
 
 ### Choose the Automatic Cup Sealing Machine if:
-1. **Takeout and delivery make up a core part of your revenue:** You must guarantee 100% leak-proof seals that withstand motorcycle delivery, courier transport, and customer handling.
+1. **Takeout and delivery make up a core part of your revenue:** You must guarantee leak-proof seals that withstand motorcycle delivery, courier transport, and customer handling.
 2. **Manual lid capping is slowing down your handoff window:** You need an automated, sensor-driven machine that seals cups in seconds (400–600 cups/hour) with automatic cup counting.
 3. **You use standard 90mm or 95mm cups:** You want universal flexibility across paper cups and plastic containers (PP/PET) with precise film logo alignment.
 
