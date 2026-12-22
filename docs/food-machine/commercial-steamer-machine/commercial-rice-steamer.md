@@ -108,7 +108,7 @@
 | **Standard Tray Size**            | 40 × 60 × 4.8 cm                                            | 40 × 60 × 4.8 cm                                            | 40 × 60 × 4.8 cm                                            | 40 × 60 × 4.8 cm                                            |
 | **Insulation Type**               | Polyurethane Foam (≥35mm)                                   | Polyurethane Foam (≥35mm)                                   | Polyurethane Foam (≥35mm)                                   | Polyurethane Foam (≥35mm)                                   |
 | **Water & Safety Systems**        | Auto-Float Refill + Anti-Dry Cutoff + Pressure Relief Valve | Auto-Float Refill + Anti-Dry Cutoff + Pressure Relief Valve | Auto-Float Refill + Anti-Dry Cutoff + Pressure Relief Valve | Auto-Float Refill + Anti-Dry Cutoff + Pressure Relief Valve |
-| **Global Shipping Options**       | DDP Ocean Freight (45–60 days) / Air Cargo (7–14 days)      | DDP Ocean Freight (45–60 days) / Air Cargo (7–14 days)      | DDP Ocean Freight (45–60 days) / Air Cargo (7–14 days)      | DDP Ocean Freight (45–60 days) / Air Cargo (7–14 days)      |
+| **Global Shipping Options**       | DDP Ocean Freight / Air Cargo      | DDP Ocean Freight / Air Cargo      | DDP Ocean Freight / Air Cargo      | DDP Ocean Freight / Air Cargo      |
 
 ---
 
@@ -140,8 +140,8 @@ Watch the live demonstration of the CECLE RC Series Commercial Stainless Steel R
 ### 1. Worldwide Logistics & Warranty Coverage
 
 * **Dual Door-to-Door Delivery Services (To-Door Delivery)**:
-  * **Economy Ocean Freight DDP to Door**: Transit time approx. **45–60 days**, including export clearance, ocean shipping, customs clearance, and liftgate delivery.
-  * **Expedited Air Cargo Express to Door**: Transit time approx. **7–14 days** for urgent kitchen fit-outs.
+  * **Economy Ocean Freight DDP to Door**: Including export clearance, ocean shipping, customs clearance, and liftgate delivery.
+  * **Expedited Air Cargo Express to Door**: For urgent kitchen fit-outs.
   * Shipped in reinforced fully enclosed wooden crates with inner polyethylene shock-dampening wrap.
 * **Factory Warranty & Spare Parts Support**:
   * Core electric heating elements, float valves, and mechanical latches include a **1-Year Official Factory Warranty**.

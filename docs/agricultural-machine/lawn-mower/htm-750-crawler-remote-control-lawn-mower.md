@@ -76,13 +76,10 @@
 ## 7. Business Terms
 
 ### **[Domestic Trade Terms (China)]**
-* **Payment Terms:** 30% deposit in advance; balance paid before shipment after production completion and video inspection confirmation.
 * **Packaging & Shipping:** Dedicated logistics delivery in standard wooden crate packaging (970 × 990 × 610 mm, gross weight 195 kg).
 * **After-Sales Service:** 1-year warranty on core components, with long-term supply of wear parts including blades, tracks, and filters.
 
 ### **[International Trade Terms]**
-* **Payment Terms:** 30% T/T deposit, 70% balance before shipment.
-* **Lead Time:** 10–15 working days.
 * **Packaging Standard:** Export-grade plywood crate (970 × 990 × 610 mm, gross weight 195 kg) designed for safe sea and land transit.
 * **After-Sales Service:** 12-month warranty on key components, backed by English technical support and remote video operation guidance.
 

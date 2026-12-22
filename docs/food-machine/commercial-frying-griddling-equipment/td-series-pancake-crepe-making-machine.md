@@ -83,7 +83,7 @@ Follow these operational protocols to maintain electrical safety, extend plate c
 | **Plate Construction**      | Cast alloy heat-storage plate + Certified food-grade non-stick finish | Cast alloy heat-storage plate + Certified food-grade non-stick finish | Cast alloy heat-storage plate + Certified food-grade non-stick finish | Cast alloy heat-storage plate + Certified food-grade non-stick finish |
 | **Chassis Material**        | Food-grade SUS stainless steel                               | Food-grade SUS stainless steel                               | Food-grade SUS stainless steel                               | Food-grade SUS stainless steel                               |
 | **Temperature Range**       | 50°C – 300°C Step-Less                                       | 50°C – 300°C Step-Less                                       | 50°C – 300°C Step-Less                                       | 50°C – 300°C Step-Less                                       |
-| **Global Shipping Options** | Air Express (7–14 days) / DDP Sea (45–55 days)               | DDP Ocean Freight (45–55 days)                               | DDP Ocean Freight (45–55 days)                               | DDP Ocean Freight (45–55 days)                               |
+| **Global Shipping Options** | Air Express / DDP Sea               | DDP Ocean Freight                               | DDP Ocean Freight                               | DDP Ocean Freight                               |
 
 ---
 
@@ -116,8 +116,8 @@ Watch the commercial electric pancake and crepe machine in live operation—demo
 ### 1. Global Logistics & Warranty Coverage
 
 * **Worldwide Door-to-Door Delivery**:
-  * **Economical Ocean Freight DDP to Door**: Transit time of **45–55 days**, covering export documentation, ocean shipping, import customs clearance, and prepaid local delivery.
-  * **Expedited Air Cargo**: Recommended for model TD-20, delivering in **7–14 days** with real-time tracking.
+  * **Economical Ocean Freight DDP to Door**: Covering export documentation, ocean shipping, import customs clearance, and prepaid local delivery.
+  * **Expedited Air Cargo**: Recommended for model TD-20, with real-time tracking.
   * Packaged in reinforced, impact-resistant export packaging with shock-absorbing foam padding to safeguard the non-stick surface during international transit.
 * **Factory Warranty & Spare Parts Support**:
   * Core heating assemblies and thermostat controllers are covered by a **1-Year Official Factory Warranty**.
