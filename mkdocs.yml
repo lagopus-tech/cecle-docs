@@ -461,6 +461,7 @@ nav:
       - Garlic Peeling Machine Series:
           - Garlic Peeling Machine Series: food-machine/garlic-peeling-machine/garlic-peeling-machine-series.md
       - Vegetable Slicing Machine Series:
+          - Overview: food-machine/slicing-machine/commercial-vegetable-slicing-cutting-equipment-series.md
           - Slicer & Shredder Series: food-machine/slicing-machine/commercial-vegetable-slicer-shredder-series.md
           - Double-Speed Vegetable Cutter: food-machine/slicing-machine/commercial-vegetable-slicer-series.md
           - Pneumatic Slicer Series: food-machine/slicing-machine/commercial-pneumatic-slicer-series.md
@@ -493,6 +494,7 @@ nav:
           - Automatic Fried Dumpling Machine: food-machine/commercial-frying-griddling-equipment/commercial-fried-dumpling-machine.md
           - Oil-Water Separation Deep Fryer: food-machine/commercial-frying-griddling-equipment/commercial-fryer-yzg-series.md
           - Low-Temperature Vacuum Fryer: food-machine/commercial-frying-griddling-equipment/commercial-low-temperature-vacuum-fryer.md
+          - TD Series Pancake and Crepe Making Machine: food-machine/commercial-frying-griddling-equipment/td-series-pancake-crepe-making-machine.md
   - Commercial Kitchen Equipment:
       - Commercial Refrigeration Equipment:
           - Overview: kitchen-series/commercial-refrigeration-equipment/commercial-refrigeration-equipment-index.md
@@ -577,6 +579,8 @@ nav:
           - ZP-17B Rotary Tablet Press: pharmaceutical-equipment/tablet-press-machine/zp-17b-rotary-tablet-machine.md
           - ZP-5E Series Rotary Tablet Press (5E/7E/9E): pharmaceutical-equipment/tablet-press-machine/zp-5e-rotary-tablet-machine.md
           - ZP-520-21D Rotary Tablet Press: pharmaceutical-equipment/tablet-press-machine/zp-520-21d-rotary-tablet-press-machine.md
+          - THBT-80 Automatic Lollipop Tablet Press: pharmaceutical-equipment/tablet-press-machine/thbt-80-automatic-lollipop-tablet-press-machine.md
+          - THDP-3 Series Single Punch Tablet Press: pharmaceutical-equipment/tablet-press-machine/thdp-3-small-single-punch-tablet-press.md
       - Pill Making Machine:
           - CQZ Series Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-series-pill-making-machine.md
           - CQZ-3-30 Automatic Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-3-30-automatic-pill-making-machine.md
@@ -734,3 +738,6 @@ nav:
       - Harvester:
           - Maize Harvester: agricultural-machine/harvester/maize-harvester.md
           - Mini Paddy Harvester: agricultural-machine/harvester/mini-paddy-harvester.md
+      - Lawn Mower:
+          - HT-750 Crawler Remote Control Lawn Mower: agricultural-machine/lawn-mower/ht-750-crawler-remote-control-lawn-mower.md
+          - HTM-750 Crawler Remote Control Lawn Mower: agricultural-machine/lawn-mower/htm-750-crawler-remote-control-lawn-mower.md
