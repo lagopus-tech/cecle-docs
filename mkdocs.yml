@@ -581,6 +581,8 @@ nav:
           - ZP-520-21D Rotary Tablet Press: pharmaceutical-equipment/tablet-press-machine/zp-520-21d-rotary-tablet-press-machine.md
           - THBT-80 Automatic Lollipop Tablet Press: pharmaceutical-equipment/tablet-press-machine/thbt-80-automatic-lollipop-tablet-press-machine.md
           - THDP-3 Series Single Punch Tablet Press: pharmaceutical-equipment/tablet-press-machine/thdp-3-small-single-punch-tablet-press.md
+          - THDP-6 6-Ton Single Punch Tablet Press: pharmaceutical-equipment/tablet-press-machine/thdp-6-single-punch-tablet-press.md
+          - FY-15/24/30 Manual Hydraulic Press: pharmaceutical-equipment/tablet-press-machine/fy-series-manual-hydraulic-press.md
       - Pill Making Machine:
           - CQZ Series Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-series-pill-making-machine.md
           - CQZ-3-30 Automatic Pill Making Machine: pharmaceutical-equipment/tablet-press-machine/cqz-3-30-automatic-pill-making-machine.md
@@ -656,6 +658,9 @@ nav:
           - Pre-Cut BOPP Overwrap Sheets: packaging-materials/bopp-film/bopp-sheet.md
       - Tear Tape:
           - Tear Tape for Overwrapping: packaging-materials/tear-tape/tear-tape.md
+      - Strapping:
+          - PET Strapping: packaging-materials/strapping/pet-strapping.md
+          - PP Strapping: packaging-materials/strapping/pp-strapping.md
   - Material Handling Equipment:
       - Stacker Series:
           - Overview: material-handling/stacker/stacker-index.md
@@ -677,6 +682,10 @@ nav:
           - Standard Manual Pallet Jack: material-handling/pallet-jack/manual-pallet-jack.md
           - Manual Pallet Jack with Scale: material-handling/pallet-jack/electronic-scale-manual-pallet-jack.md
   - Other Equipment:
+      - Metal Detector:
+          - Overview: other-equipment/metal-detector/metal-detector-index.md
+          - Industrial Food Metal Detector: other-equipment/metal-detector/metal-detector-for-food.md
+          - Conveyor Metal Detector for Plastic Packaging: other-equipment/metal-detector/metal-detector-for-plastic.md
       - Pearl Setting Machine:
           - Overview: other-equipment/pearl-setting-machine/pearl-setting-machine-index.md
           - TD-168 Single Head Special Beads: other-equipment/pearl-setting-machine/td-168-single-head-special-beads.md
